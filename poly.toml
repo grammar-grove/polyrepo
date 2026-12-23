@@ -83,3 +83,7 @@ hooks = ["ai-rulez-validate"]
 # ~keep Poly pipes shell source on stdin, so ShellCheck cannot follow mise-tasks/.lib/polyrepo.sh (SC1091).
 # ~keep The glob is unscoped: a mise-tasks/ prefix does not match on path-scoped runs, which the hooks use.
 "**/*.sh" = ["SC1091"]
+
+# abl is a language name, not a misspelling. ~keep
+[engines.typos.extend_words]
+abl = "abl"
