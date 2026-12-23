@@ -1,0 +1,34 @@
+# Where each grammar was forked from. GitHub no longer shows it, because the repositories left their fork networks.
+# forked_at: the upstream commit the fork started from. synced: the newest upstream commit merged in.
+# mise run upstream:status lists what upstream has added since.
+
+[tree-sitter-bash]
+upstream = "https://github.com/tree-sitter/tree-sitter-bash"
+branch = "master"
+forked_at = "a06c2e4415e9bc0346c6b86d401879ffb44058f7"
+synced = "a06c2e4415e9bc0346c6b86d401879ffb44058f7"
+
+[tree-sitter-c]
+upstream = "https://github.com/tree-sitter/tree-sitter-c"
+branch = "master"
+forked_at = "b780e47fc780ddc8da13afa35a3f4ed5c157823d"
+synced = "d15369af3cb6031badc69eb02c809f5894bd6234"
+
+[tree-sitter-dockerfile]
+upstream = "https://github.com/camdencheek/tree-sitter-dockerfile"
+branch = "main"
+forked_at = "971acdd908568b4531b0ba28a445bf0bb720aba5"
+synced = "971acdd908568b4531b0ba28a445bf0bb720aba5"
+# Also merged: https://github.com/TheAuditorTool/tree-sitter-dockerfile at 33df056e1e6652b1f3e9b7636f40da0d3b1b0949.
+
+[tree-sitter-make]
+upstream = "https://github.com/alemuller/tree-sitter-make"
+branch = "main"
+forked_at = "a4b9187417d6be349ee5fd4b6e77b4172c6827dd"
+synced = "a4b9187417d6be349ee5fd4b6e77b4172c6827dd"
+
+[tree-sitter-sql]
+upstream = "https://github.com/DerekStride/tree-sitter-sql"
+branch = "main"
+forked_at = "4cd7224bfcf1fee23227c4d626760341c9b26772"
+synced = "6d4b4c1d6000050a2dc6c3fb33b30cfdd8ae6a97"

@@ -1,0 +1,16 @@
+---
+type: Decision
+title: Grammar Maintenance
+x-ai-rulez:
+  kind: rule
+  id: grammar-maintenance
+  metadata:
+    priority: critical
+---
+
+- Change `grammar.js` (or `grammar/`) and add a corpus case under `test/corpus/` for every fix. Never edit `src/parser.c`, `src/grammar.json` or `src/node-types.json` by hand.
+- Run `mise run test`, `mise run lint` and `mise run format` in the grammar repository, then commit the regenerated `src/` with the change; CI (`mise run verify`) fails on stale output. `tree-sitter-sql` does not commit its parser.
+- Never rewrite or force-push `main`: `tree-sitter-language-pack` pins commits by SHA.
+- A change reaches users only when the pin in `tree-sitter-language-pack` moves: update `rev` in `sources/language_definitions.json` there.
+- Keep `LICENSE` and upstream copyright lines.
+- Keep repositories minimal: no language bindings, package manifests or publishing workflows. CI changes go in `dot-github/.github/workflows/grammar-ci.yml`, so every grammar stays identical.

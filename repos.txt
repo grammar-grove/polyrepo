@@ -1,0 +1,8 @@
+# Every repository this workspace manages, one per line: <directory> <remote>.
+# The directory is relative to the polyrepo root. The mise tasks in mise-tasks/ read this file.
+dot-github git@github.com:grammar-grove/.github.git
+tree-sitter-bash git@github.com:grammar-grove/tree-sitter-bash.git
+tree-sitter-c git@github.com:grammar-grove/tree-sitter-c.git
+tree-sitter-dockerfile git@github.com:grammar-grove/tree-sitter-dockerfile.git
+tree-sitter-make git@github.com:grammar-grove/tree-sitter-make.git
+tree-sitter-sql git@github.com:grammar-grove/tree-sitter-sql.git
