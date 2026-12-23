@@ -18,3 +18,4 @@ x-ai-rulez:
 4. For conflicts in `src/`, take either side, then `mise run generate`.
 5. `mise run test`, `mise run lint`, `mise run format`, `mise run verify` (after committing).
 6. Set `synced` in `upstreams.toml` to the merged upstream commit and commit that in the polyrepo.
+7. For open upstream pull requests, follow "Bring in upstream pull requests" in `CONTRIBUTING.md`.

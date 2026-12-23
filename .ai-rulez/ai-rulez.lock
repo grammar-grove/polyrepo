@@ -4,7 +4,7 @@
 version = 1
 ai_rulez_version = '5.20.0'
 scope = 'all'
-tree = 'sha256:fbe1ab57f52ba2ed5a330ecc614cfe678c41ca41810ff12008f2146a4f51bd80'
+tree = 'sha256:8d3d0ddfbc31884cdd00a20edd366c6a2c0e2c18edadaeffb87b863c416ecbab'
 
 [[include]]
 name = 'xberg-core'
@@ -20,7 +20,7 @@ digest = 'sha256:c35eaccc457393dbc2dd178251287fe974e0559655caa09bc831f33c01542c8
 name = 'add-grammar'
 source = '.ai-rulez/skills/add-grammar/SKILL.md'
 commit = ''
-digest = 'sha256:f3ad63a023ba72fc68dc89e19ba4b5cb3cba48ace1c4a062d7156116876f9fe1'
+digest = 'sha256:18d8ee8299c86eaf8a8ba389e98b15f2ae531cd048492a95355989731be1a036'
 
 [[served]]
 name = 'adr-authoring'
@@ -134,7 +134,7 @@ digest = 'sha256:7ab2b543dc6608f204c957fedfc55ae902d22fda9dc8a52252330ff9b1406ff
 name = 'sync-upstream'
 source = '.ai-rulez/skills/sync-upstream/SKILL.md'
 commit = ''
-digest = 'sha256:d757ae600f8e4c41cd65d1b08ed438b9c66913f209fa367c1f5ced4a4765a12e'
+digest = 'sha256:b9d0ca5dec7151d838f9fef6ee9c998c96c1fcbb8d7caf7f5a1954049c76a53e'
 
 [[served]]
 name = 'tdd-workflow'
@@ -164,7 +164,7 @@ digest = 'sha256:94ae026fe1765f96fa206e54d3badf3fbc940d4c6a8fe341263394f0150e290
 kind = 'rule'
 id = 'grammar-maintenance'
 path = 'rules/grammar-maintenance.md'
-digest = 'sha256:c20b13304f4dbcc0cb909ebe132883c644ea75fdfe21738219f7e99d70be7f14'
+digest = 'sha256:c846b802ac9c33708b80447ca89d523a75535c389e6e1765ae0ef78d9e8f487a'
 
 [[item]]
 kind = 'rule'
@@ -176,10 +176,10 @@ digest = 'sha256:0eed6ab904b119406b7ac9898b1ab22641b494e4e6b56a6200b5a6d30465134
 kind = 'skill'
 id = 'add-grammar'
 path = 'skills/add-grammar'
-digest = 'sha256:df1e809a258567b253ad935f535eea8b84ebd7c0af75b82310a6d9f860026e49'
+digest = 'sha256:60d90edcf0647df0e13e10c78c5a5927fdaa599083510dfbcaf0dd3bc027867a'
 
 [[item]]
 kind = 'skill'
 id = 'sync-upstream'
 path = 'skills/sync-upstream'
-digest = 'sha256:deea1846c8cfa840ebabebede31953ef4f2c259c290382dc713474ca0a9c6eda'
+digest = 'sha256:bf202c75a56515781a4df2fda4139214f857db93eb8c69d8e810db30bd513106'

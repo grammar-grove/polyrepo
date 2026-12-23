@@ -9,8 +9,11 @@
 
 Polyrepo workspace for the [Grammar Grove](https://github.com/grammar-grove) organization: maintained
 [Tree-sitter](https://tree-sitter.github.io/tree-sitter/) grammars, looked after by AI agents. They exist to be consumed
-by [tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack) and are **not published** to any
-package registry.
+by [tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack). Versions are GitHub tags and
+releases; nothing is **published** to a package registry.
+
+[CONTRIBUTING.md](CONTRIBUTING.md) covers what we accept (permissive licenses only), how to add a grammar, merging
+upstream pull requests and releasing.
 
 This repository tracks only workspace orchestration: the repository registry, fork origins, AI governance, tasks and
 lint config. Every subdirectory below is an independent git repository, cloned by `mise run setup:clone` and ignored
@@ -60,8 +63,8 @@ Each grammar has the same tasks: `mise run generate`, `test`, `verify`, `lint`, 
 
 ## Working with agents
 
-Start an agent at this root. [`.ai-rulez/`](.ai-rulez/) holds the workspace rules and two skills: `add-grammar` (fork,
-detach, record the origin, register) and `sync-upstream`. The generated `AGENTS.md`, `CLAUDE.md` and per-harness files
+Start an agent at this root. [`.ai-rulez/`](.ai-rulez/) holds the workspace rules and two skills: `add-grammar` (follows
+[CONTRIBUTING.md](CONTRIBUTING.md)) and `sync-upstream`. The generated `AGENTS.md`, `CLAUDE.md` and per-harness files
 are gitignored.
 
 A grammar change reaches users when `tree-sitter-language-pack` moves its pinned commit.
