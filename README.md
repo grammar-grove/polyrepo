@@ -12,9 +12,6 @@ Polyrepo workspace for the [Grammar Grove](https://github.com/grammar-grove) org
 by [tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack). Versions are GitHub tags and
 releases; nothing is **published** to a package registry.
 
-[CONTRIBUTING.md](CONTRIBUTING.md) covers what we accept (permissive licenses only), how to add a grammar, merging
-upstream pull requests and releasing.
-
 This repository tracks only workspace orchestration: the repository registry, fork origins, AI governance, tasks and
 lint config. Every subdirectory below is an independent git repository, cloned by `mise run setup:clone` and ignored
 here.
@@ -63,8 +60,17 @@ Each grammar has the same tasks: `mise run generate`, `test`, `verify`, `lint`, 
 
 ## Working with agents
 
-Start an agent at this root. [`.ai-rulez/`](.ai-rulez/) holds the workspace rules and two skills: `add-grammar` (follows
-[CONTRIBUTING.md](CONTRIBUTING.md)) and `sync-upstream`. The generated `AGENTS.md`, `CLAUDE.md` and per-harness files
-are gitignored.
+Start an agent at this root. Conventions live in [`.ai-rulez/`](.ai-rulez/), as in our other polyrepos:
 
-A grammar change reaches users when `tree-sitter-language-pack` moves its pinned commit.
+- [`rules/grammar-maintenance.md`](.ai-rulez/rules/grammar-maintenance.md): what we accept (permissive licenses only),
+  what a grammar repository holds, releases.
+- [`skills/add-grammar`](.ai-rulez/skills/add-grammar/SKILL.md): license handling, forking, detaching, merging upstream
+  pull requests, layout.
+- [`skills/sync-upstream`](.ai-rulez/skills/sync-upstream/SKILL.md): merging new upstream commits.
+
+The generated `AGENTS.md`, `CLAUDE.md` and per-harness files are gitignored. `tree-sitter-language-pack` pins each
+grammar by commit and moves those pins itself.
+
+## License
+
+[MIT](LICENSE). Each grammar carries its own license with its upstream authors' copyright.
