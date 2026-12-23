@@ -32,3 +32,138 @@ upstream = "https://github.com/DerekStride/tree-sitter-sql"
 branch = "main"
 forked_at = "4cd7224bfcf1fee23227c4d626760341c9b26772"
 synced = "6d4b4c1d6000050a2dc6c3fb33b30cfdd8ae6a97"
+
+[tree-sitter-graphql]
+upstream = "https://github.com/bkegley/tree-sitter-graphql"
+branch = "master"
+forked_at = "5e66e961eee421786bdda8495ed1db045e06b5fe"
+synced = "5e66e961eee421786bdda8495ed1db045e06b5fe"
+merged_prs = [15]
+
+[tree-sitter-motoko]
+upstream = "https://github.com/polychromatist/tree-sitter-motoko"
+branch = "main"
+forked_at = "a172fd1ddc09b9c3806c0d6ecd71ee2f5160aebc"
+synced = "a172fd1ddc09b9c3806c0d6ecd71ee2f5160aebc"
+
+[tree-sitter-postscript]
+upstream = "https://github.com/smoeding/tree-sitter-postscript"
+branch = "main"
+forked_at = "d352ed652a2b39cfa1567c1b77a44e275399bacf"
+synced = "d352ed652a2b39cfa1567c1b77a44e275399bacf"
+
+[tree-sitter-reason]
+upstream = "https://github.com/danielo515/tree-sitter-reason"
+branch = "main"
+forked_at = "936958c8c3b2d76cbeb4dffcfe5a8f929c958e7a"
+synced = "936958c8c3b2d76cbeb4dffcfe5a8f929c958e7a"
+merged_prs = [1]
+
+[tree-sitter-plantuml]
+upstream = "https://github.com/Decodetalkers/tree_sitter_plantuml"
+branch = "master"
+forked_at = "c7361a1d481dc1ff6700b14ea1d5efc549b72713"
+synced = "c7361a1d481dc1ff6700b14ea1d5efc549b72713"
+
+[tree-sitter-xquery]
+upstream = "https://github.com/grantmacken/tree-sitter-xquery"
+branch = "main"
+forked_at = "85f15e8f6388981678838407c25f9222a7abe14b"
+synced = "85f15e8f6388981678838407c25f9222a7abe14b"
+
+[tree-sitter-wolfram]
+upstream = "https://github.com/LumaKernel/tree-sitter-wolfram"
+branch = "main"
+forked_at = "ab3506a5b49b7d76a8ed06958d0b2b7be91a5d34"
+synced = "ab3506a5b49b7d76a8ed06958d0b2b7be91a5d34"
+
+[tree-sitter-promela]
+upstream = "https://github.com/siraben/tree-sitter-promela"
+branch = "master"
+forked_at = "91da8f141c3c4c695eb71018c8a7b2e7ea39c167"
+synced = "91da8f141c3c4c695eb71018c8a7b2e7ea39c167"
+
+[tree-sitter-abnf]
+upstream = "https://github.com/jmitchell/tree-sitter-abnf"
+branch = "master"
+forked_at = "f68bb6e3cfcc2a3eebf11f47e27efffb128c001f"
+synced = "f68bb6e3cfcc2a3eebf11f47e27efffb128c001f"
+
+[tree-sitter-yul]
+upstream = "https://github.com/emilbayes/tree-sitter-yul"
+branch = "master"
+forked_at = "08af8a3d1621794f9ca7feadc5bfcb49081281e9"
+synced = "08af8a3d1621794f9ca7feadc5bfcb49081281e9"
+
+[tree-sitter-djot]
+upstream = "https://codeberg.org/treeman/tree-sitter-djot"
+branch = "master"
+forked_at = "759a61896ccb2200a4becec4443e768638a21d58"
+synced = "531b9b04f0e3e830964ee900a75cc78108c2180b"
+
+[tree-sitter-typst]
+upstream = "https://github.com/uben0/tree-sitter-typst"
+branch = "master"
+forked_at = "46cf4ded12ee974a70bf8457263b67ad7ee0379d"
+synced = "46cf4ded12ee974a70bf8457263b67ad7ee0379d"
+merged_prs = [57, 51, 56]
+
+[tree-sitter-agda]
+upstream = "https://github.com/tree-sitter/tree-sitter-agda"
+branch = "master"
+forked_at = "e8d47a6987effe34d5595baf321d82d3519a8527"
+synced = "e8d47a6987effe34d5595baf321d82d3519a8527"
+merged_prs = [27]
+
+[tree-sitter-crystal]
+upstream = "https://github.com/keidax/tree-sitter-crystal"
+branch = "main"
+forked_at = "51ad1411de9414b4600227553bb70953c352a627"
+synced = "51ad1411de9414b4600227553bb70953c352a627"
+
+[tree-sitter-koto]
+upstream = "https://github.com/koto-lang/tree-sitter-koto"
+branch = "main"
+forked_at = "e8d41cbaca867aa1b0213e1fc1caeaf593da7bf7"
+synced = "e8d41cbaca867aa1b0213e1fc1caeaf593da7bf7"
+
+[tree-sitter-snakemake]
+upstream = "https://github.com/osthomas/tree-sitter-snakemake"
+branch = "main"
+forked_at = "68010430c3e51c0e84c1ce21c6551df0e2469f51"
+synced = "68010430c3e51c0e84c1ce21c6551df0e2469f51"
+
+[tree-sitter-beancount]
+upstream = "https://github.com/polarmutex/tree-sitter-beancount"
+branch = "master"
+forked_at = "97e38a1f9a20ec3d34ea9381bb45f2ba988c0de0"
+synced = "97e38a1f9a20ec3d34ea9381bb45f2ba988c0de0"
+merged_prs = [161, 164]
+
+[tree-sitter-koka]
+upstream = "https://github.com/koka-community/tree-sitter-koka"
+branch = "main"
+forked_at = "07b1ce29a06656b552f7f198e572499062ccfffe"
+synced = "07b1ce29a06656b552f7f198e572499062ccfffe"
+merged_prs = [11]
+
+[tree-sitter-tlaplus]
+upstream = "https://github.com/tlaplus-community/tree-sitter-tlaplus"
+branch = "main"
+forked_at = "add40814fda369f6efd989977b2c498aaddde984"
+synced = "add40814fda369f6efd989977b2c498aaddde984"
+merged_prs = [146]
+
+[tree-sitter-yaml]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-yaml"
+branch = "master"
+forked_at = "a1c4812a73ec5e089de8e441fdea3a921e8d5079"
+synced = "a1c4812a73ec5e089de8e441fdea3a921e8d5079"
+merged_prs = [47, 35, 50]
+
+[tree-sitter-abl]
+upstream = "https://github.com/usagi-coffee/tree-sitter-abl"
+branch = "master"
+forked_at = "0caa50726a3006eba419eabc30892d0d7944cd86"
+synced = "0caa50726a3006eba419eabc30892d0d7944cd86"
+merged_prs = [141]

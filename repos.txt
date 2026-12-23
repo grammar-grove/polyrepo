@@ -1,8 +1,29 @@
 # Every repository this workspace manages, one per line: <directory> <remote>.
 # The directory is relative to the polyrepo root. The mise tasks in mise-tasks/ read this file.
 dot-github git@github.com:grammar-grove/.github.git
+tree-sitter-abl git@github.com:grammar-grove/tree-sitter-abl.git
+tree-sitter-abnf git@github.com:grammar-grove/tree-sitter-abnf.git
+tree-sitter-agda git@github.com:grammar-grove/tree-sitter-agda.git
 tree-sitter-bash git@github.com:grammar-grove/tree-sitter-bash.git
+tree-sitter-beancount git@github.com:grammar-grove/tree-sitter-beancount.git
 tree-sitter-c git@github.com:grammar-grove/tree-sitter-c.git
+tree-sitter-crystal git@github.com:grammar-grove/tree-sitter-crystal.git
+tree-sitter-djot git@github.com:grammar-grove/tree-sitter-djot.git
 tree-sitter-dockerfile git@github.com:grammar-grove/tree-sitter-dockerfile.git
+tree-sitter-graphql git@github.com:grammar-grove/tree-sitter-graphql.git
+tree-sitter-koka git@github.com:grammar-grove/tree-sitter-koka.git
+tree-sitter-koto git@github.com:grammar-grove/tree-sitter-koto.git
 tree-sitter-make git@github.com:grammar-grove/tree-sitter-make.git
+tree-sitter-motoko git@github.com:grammar-grove/tree-sitter-motoko.git
+tree-sitter-plantuml git@github.com:grammar-grove/tree-sitter-plantuml.git
+tree-sitter-postscript git@github.com:grammar-grove/tree-sitter-postscript.git
+tree-sitter-promela git@github.com:grammar-grove/tree-sitter-promela.git
+tree-sitter-reason git@github.com:grammar-grove/tree-sitter-reason.git
+tree-sitter-snakemake git@github.com:grammar-grove/tree-sitter-snakemake.git
 tree-sitter-sql git@github.com:grammar-grove/tree-sitter-sql.git
+tree-sitter-tlaplus git@github.com:grammar-grove/tree-sitter-tlaplus.git
+tree-sitter-typst git@github.com:grammar-grove/tree-sitter-typst.git
+tree-sitter-wolfram git@github.com:grammar-grove/tree-sitter-wolfram.git
+tree-sitter-xquery git@github.com:grammar-grove/tree-sitter-xquery.git
+tree-sitter-yaml git@github.com:grammar-grove/tree-sitter-yaml.git
+tree-sitter-yul git@github.com:grammar-grove/tree-sitter-yul.git

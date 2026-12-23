@@ -4,11 +4,7 @@ required_version = ">=0.36.0"
 exclude = [
   ".worktrees/**",
   "dot-github/**",
-  "tree-sitter-bash/**",
-  "tree-sitter-c/**",
-  "tree-sitter-dockerfile/**",
-  "tree-sitter-make/**",
-  "tree-sitter-sql/**",
+  "tree-sitter-*/**",
   ".basemind/**",
   ".polylint/**",
   "node_modules/**",
