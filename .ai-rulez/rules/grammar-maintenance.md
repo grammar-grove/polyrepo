@@ -14,3 +14,4 @@ x-ai-rulez:
 - A change reaches users only when the pin in `tree-sitter-language-pack` moves: update `rev` in `sources/language_definitions.json` there.
 - Keep `LICENSE` and upstream copyright lines.
 - Keep repositories minimal: no language bindings, package manifests or publishing workflows. CI changes go in `dot-github/.github/workflows/grammar-ci.yml`, so every grammar stays identical.
+- Write `mise.lock` with the mise version CI installs (pinned in `xberg-io/actions/setup-mise`), not a newer local one, which writes a lockfile format CI cannot read: `mise x github:jdx/mise@<version> -- mise lock`, after `mise trust` with that same binary.
