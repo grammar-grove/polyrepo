@@ -55,11 +55,13 @@ def main() -> int:
     if dirty:
         sys.exit(f"commit or discard local changes first: {', '.join(dirty)}")
     ci_mise = ["mise", "x", f"github:jdx/mise@{mise}", "--", "mise"]
+    # The older binary does not see the trust the newer one recorded.
+    os.environ["MISE_TRUSTED_CONFIG_PATHS"] = str(ROOT)
     for path in retarget(cli, abi):
         folder = path.parent
         if not (folder / "mise.lock").is_file():
             continue  # this override shares the template lock file
-        if not (run(folder, *ci_mise, "trust", "-q") and run(folder, *ci_mise, "lock")):
+        if not run(folder, *ci_mise, "lock"):
             sys.exit(f"{folder}: could not write mise.lock")
     # An override without its own lock file uses the shared one.
     if not run(ROOT, "mise", "run", "grammars:sync"):
