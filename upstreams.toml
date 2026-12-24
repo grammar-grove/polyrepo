@@ -173,6 +173,7 @@ merged_prs = [47, 35, 50]
 [tree-sitter-abl]
 upstream = "https://github.com/usagi-coffee/tree-sitter-abl"
 branch = "master"
+fresh = true
 forked_at = "0caa50726a3006eba419eabc30892d0d7944cd86"
 synced = "0caa50726a3006eba419eabc30892d0d7944cd86"
 
