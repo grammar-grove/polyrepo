@@ -73,6 +73,7 @@ tree-sitter-tsql git@github.com:grammar-grove/tree-sitter-tsql.git
 tree-sitter-typst git@github.com:grammar-grove/tree-sitter-typst.git
 tree-sitter-v git@github.com:grammar-grove/tree-sitter-v.git
 tree-sitter-vala git@github.com:grammar-grove/tree-sitter-vala.git
+tree-sitter-verilog git@github.com:grammar-grove/tree-sitter-verilog.git
 tree-sitter-wgsl git@github.com:grammar-grove/tree-sitter-wgsl.git
 tree-sitter-wolfram git@github.com:grammar-grove/tree-sitter-wolfram.git
 tree-sitter-x86asm git@github.com:grammar-grove/tree-sitter-x86asm.git

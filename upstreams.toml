@@ -529,3 +529,10 @@ branch = "master"
 fresh = true
 forked_at = "2c27e329f7724e39f40439e68e22133e285a3e3b"
 synced = "2c27e329f7724e39f40439e68e22133e285a3e3b"
+
+[tree-sitter-verilog]
+upstream = "https://github.com/gmlarumbe/tree-sitter-systemverilog"
+branch = "master"
+fresh = true
+forked_at = "b9b112a3035ad764ffae07b9b66fefd63e08fb3f"
+synced = "b9b112a3035ad764ffae07b9b66fefd63e08fb3f"
