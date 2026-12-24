@@ -30,11 +30,11 @@ what.
 
 ## Steps
 
-1. `gh repo fork <owner>/<repo> --org grammar-grove --clone=false`.
-2. Detach: repository Settings, Danger Zone, "Leave fork network". Irreversible, and `gh` has no command for it, so ask
-   the user first. `gh api repos/grammar-grove/<repo> --jq .fork` must print `false`. Then reset Actions or pushes may
-   be ignored: `gh api -X PUT repos/grammar-grove/<repo>/actions/permissions -F enabled=false`, then `-F enabled=true`.
-3. Rename the default branch to `main`.
+1. Do not create a GitHub fork. Clone upstream into `tree-sitter-<language>`, rename its remote to `upstream` and its
+   default branch to `main`. A grammar inside a monorepo is extracted with only its directory's history (check that no
+   commit holds files from outside it); record `directory` in `upstreams.toml`.
+2. When the work below is done, `gh repo create grammar-grove/<repo> --public`, add it as `origin` and push `main` only.
+3. GitHub adds its default labels a few seconds after creation: check them again afterwards.
 4. Merge open upstream pull requests (below).
 5. Remove everything that is not the grammar, including the whole previous `.github/`. Keep `package.json` only if
    `grammar.js` needs it (ES modules), and a script only if CI or a consumer runs it.

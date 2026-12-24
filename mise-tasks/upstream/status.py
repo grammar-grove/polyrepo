@@ -21,7 +21,10 @@ for name, entry in tomllib.loads((config / "upstreams.toml").read_text()).items(
     repo = root / name
     try:
         git(repo, "fetch", "--quiet", "--no-tags", entry["upstream"], entry["branch"])
-        pending = git(repo, "log", "--oneline", "HEAD..FETCH_HEAD")
+        # A grammar extracted from a monorepo shares no history with its upstream.
+        directory = entry.get("directory")
+        span = [f"{entry['synced']}..FETCH_HEAD", "--", directory] if directory else ["HEAD..FETCH_HEAD"]
+        pending = git(repo, "log", "--oneline", *span)
     except (OSError, subprocess.CalledProcessError) as error:
         failed.append(name)
         sys.stderr.write(f"{name}: {getattr(error, 'stderr', error)}\n")
