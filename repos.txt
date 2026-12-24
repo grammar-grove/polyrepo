@@ -54,6 +54,7 @@ tree-sitter-postscript git@github.com:grammar-grove/tree-sitter-postscript.git
 tree-sitter-promela git@github.com:grammar-grove/tree-sitter-promela.git
 tree-sitter-proverif git@github.com:grammar-grove/tree-sitter-proverif.git
 tree-sitter-prql git@github.com:grammar-grove/tree-sitter-prql.git
+tree-sitter-puppet git@github.com:grammar-grove/tree-sitter-puppet.git
 tree-sitter-re2c git@github.com:grammar-grove/tree-sitter-re2c.git
 tree-sitter-reason git@github.com:grammar-grove/tree-sitter-reason.git
 tree-sitter-ron git@github.com:grammar-grove/tree-sitter-ron.git
@@ -68,6 +69,7 @@ tree-sitter-tmux git@github.com:grammar-grove/tree-sitter-tmux.git
 tree-sitter-toml git@github.com:grammar-grove/tree-sitter-toml.git
 tree-sitter-tsql git@github.com:grammar-grove/tree-sitter-tsql.git
 tree-sitter-typst git@github.com:grammar-grove/tree-sitter-typst.git
+tree-sitter-v git@github.com:grammar-grove/tree-sitter-v.git
 tree-sitter-vala git@github.com:grammar-grove/tree-sitter-vala.git
 tree-sitter-wgsl git@github.com:grammar-grove/tree-sitter-wgsl.git
 tree-sitter-wolfram git@github.com:grammar-grove/tree-sitter-wolfram.git

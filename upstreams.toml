@@ -225,6 +225,7 @@ merged_prs = [48, 42]
 [tree-sitter-scss]
 upstream = "https://github.com/tree-sitter-grammars/tree-sitter-scss"
 branch = "master"
+fresh = true
 forked_at = "5da5ba71a558b007b352c505bfcd9095ae337022"
 synced = "5da5ba71a558b007b352c505bfcd9095ae337022"
 merged_prs = [24, 25, 1]
@@ -495,3 +496,16 @@ branch = "master"
 forked_at = "a4fad351bfa5efdcb379b40c36671413fbe9caac"
 synced = "a4fad351bfa5efdcb379b40c36671413fbe9caac"
 merged_prs = [3]
+
+[tree-sitter-puppet]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-puppet"
+branch = "master"
+fresh = true
+forked_at = "15f192929b7d317f5914de2b4accd37b349182a6"
+synced = "15f192929b7d317f5914de2b4accd37b349182a6"
+
+[tree-sitter-v]
+upstream = "https://github.com/nedpals/tree-sitter-v"
+branch = "master"
+forked_at = "fee18d64a51127b32a221a56509f77c942d9923f"
+synced = "fee18d64a51127b32a221a56509f77c942d9923f"
