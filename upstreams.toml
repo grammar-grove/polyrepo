@@ -19,6 +19,7 @@ merged_prs = [258, 284, 306, 314, 322, 325, 331, 333, 340]
 [tree-sitter-dockerfile]
 upstream = "https://github.com/camdencheek/tree-sitter-dockerfile"
 branch = "main"
+fresh = true
 forked_at = "971acdd908568b4531b0ba28a445bf0bb720aba5"
 synced = "971acdd908568b4531b0ba28a445bf0bb720aba5"
 # Also merged: https://github.com/TheAuditorTool/tree-sitter-dockerfile at 33df056e1e6652b1f3e9b7636f40da0d3b1b0949.
@@ -73,6 +74,7 @@ synced = "c7361a1d481dc1ff6700b14ea1d5efc549b72713"
 [tree-sitter-xquery]
 upstream = "https://github.com/grantmacken/tree-sitter-xquery"
 branch = "main"
+fresh = true
 forked_at = "85f15e8f6388981678838407c25f9222a7abe14b"
 synced = "85f15e8f6388981678838407c25f9222a7abe14b"
 
@@ -91,6 +93,7 @@ synced = "91da8f141c3c4c695eb71018c8a7b2e7ea39c167"
 [tree-sitter-abnf]
 upstream = "https://github.com/jmitchell/tree-sitter-abnf"
 branch = "master"
+fresh = true
 forked_at = "f68bb6e3cfcc2a3eebf11f47e27efffb128c001f"
 synced = "f68bb6e3cfcc2a3eebf11f47e27efffb128c001f"
 
@@ -103,6 +106,7 @@ synced = "08af8a3d1621794f9ca7feadc5bfcb49081281e9"
 [tree-sitter-djot]
 upstream = "https://codeberg.org/treeman/tree-sitter-djot"
 branch = "master"
+fresh = true
 forked_at = "759a61896ccb2200a4becec4443e768638a21d58"
 synced = "531b9b04f0e3e830964ee900a75cc78108c2180b"
 
@@ -265,6 +269,7 @@ synced = "d974a14c2ca7b6303588c813e120864db0f7ab02"
 [tree-sitter-asciidoc]
 upstream = "https://github.com/cathaysia/tree-sitter-asciidoc"
 branch = "master"
+fresh = true
 forked_at = "882e43173427b831cd0d98ab3525501bed6ea214"
 synced = "882e43173427b831cd0d98ab3525501bed6ea214"
 
