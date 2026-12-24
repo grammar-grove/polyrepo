@@ -14,7 +14,7 @@ x-ai-rulez:
 - A grammar repository holds only the grammar (`grammar.js`, `grammar/`, `src/`, `queries/`, `test/`, `tree-sitter.json`), its license, README, and the shared mise, poly, editor and CI files. No language bindings, package manifests, lint configs of other tools or registry publishing.
 - Change `grammar.js` (or `grammar/`) and add a corpus case under `test/corpus/` for every fix. Never edit `src/parser.c`, `src/grammar.json` or `src/node-types.json` by hand.
 - Parsers use ABI 15 (`tree-sitter generate --abi 15`) with one tree-sitter CLI version, the latest release, in every grammar. Upgrade all grammars together and release each.
-- A parser too large for GitHub's 100 MB limit is compacted and committed (`tree-sitter-sql`) or, if it still does not fit, left uncommitted with `grammar.json`, `node-types.json` and the scanner checked for staleness (`tree-sitter-abl`).
+- A parser too large for GitHub's 100 MB limit is compacted and committed (`tree-sitter-sql`) or, if it still does not fit, left uncommitted with `grammar.json`, `node-types.json` and the scanner checked for staleness.
 - Scanner state is capped at 1024 bytes: `serialize` returns what it wrote and never writes past it, `deserialize` resets all state, and deeply nested input gives a parse error, not an abort. A memory-safety fix gets a corpus case that fails without it where input can reach it.
 - Run `mise run test`, `mise run lint` and `mise run format`, then commit the regenerated `src/` with the change; CI fails on stale or uncommitted output (`mise run verify`, then an untracked-file check on `src/`).
 - Never rewrite or force-push `main`: consumers pin commits by SHA.
