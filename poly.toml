@@ -81,6 +81,8 @@ revision = "v5"
 hooks = ["ai-rulez-validate"]
 
 [per_file_ignores]
+# mise passes usage_* variables in lower case, and task output is printed. ~keep
+"mise-tasks/**" = ["SIM112", "T201"]
 # ~keep Poly pipes shell source on stdin, so ShellCheck cannot follow mise-tasks/.lib/polyrepo.sh (SC1091).
 # ~keep The glob is unscoped: a mise-tasks/ prefix does not match on path-scoped runs, which the hooks use.
 "**/*.sh" = ["SC1091"]
@@ -88,7 +90,3 @@ hooks = ["ai-rulez-validate"]
 # abl is a language name, not a misspelling. ~keep
 [engines.typos.extend_words]
 abl = "abl"
-
-# mise passes usage_* variables in lower case, and task output is printed. ~keep
-[per_file_ignores]
-"mise-tasks/**" = ["SIM112", "T201"]
