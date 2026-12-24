@@ -89,6 +89,8 @@ Start an agent at this root. Conventions live in [`.ai-rulez/`](.ai-rulez/), as 
   pull requests, layout.
 - [`skills/sync-upstream`](.ai-rulez/skills/sync-upstream/SKILL.md): merging new upstream commits.
 
+Parsers are generated with ABI 15, so consumers need a tree-sitter runtime 0.25 or newer.
+
 The generated `AGENTS.md`, `CLAUDE.md` and per-harness files are gitignored. `tree-sitter-language-pack` pins each
 grammar by commit and moves those pins itself.
 

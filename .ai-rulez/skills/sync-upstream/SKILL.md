@@ -12,7 +12,8 @@ x-ai-rulez:
 
 # Sync Upstream
 
-1. `mise run upstream:status` lists unmerged commits per grammar.
+1. `mise run upstream:status` lists unmerged commits per grammar. An upstream may have moved off GitHub
+   (`tree-sitter-djot` is on Codeberg): `upstreams.toml` holds the live URL.
 2. In a worktree of the grammar, `git fetch <upstream> <branch>` (both from `upstreams.toml`), then
    `git merge FETCH_HEAD`. Merge, never rebase.
 3. Resolve modify/delete conflicts on removed files by keeping them deleted, and `git rm` any such file the merge adds.

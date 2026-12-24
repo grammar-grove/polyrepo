@@ -8,12 +8,16 @@ x-ai-rulez:
     priority: critical
 ---
 
-- Accept only permissively licensed grammars: MIT, Apache-2.0, BSD-2/3-Clause, ISC, 0BSD, Unlicense or CC0-1.0. No license, copyleft or source-available means no fork. Our work is MIT; upstream license files, notices and copyright lines stay (the `add-grammar` skill has the table).
+- Accept only permissively licensed grammars: MIT, Apache-2.0, BSD-2/3-Clause, ISC, 0BSD, Unlicense or CC0-1.0. No license, copyleft or source-available means no fork. Our work is MIT; upstream license files, notices and copyright lines stay (the `add-grammar` skill has the table). The test covers every file, not only `LICENSE`: snippets pasted into scanners (StackOverflow and CodeReview answers are CC BY-SA, so copyleft) are rewritten from the specification or the grammar is not forked.
 - A grammar repository holds only the grammar (`grammar.js`, `grammar/`, `src/`, `queries/`, `test/`, `tree-sitter.json`), its license, README, and the shared mise, poly, editor and CI files. No language bindings, package manifests, lint configs of other tools or registry publishing.
 - Change `grammar.js` (or `grammar/`) and add a corpus case under `test/corpus/` for every fix. Never edit `src/parser.c`, `src/grammar.json` or `src/node-types.json` by hand.
-- Run `mise run test`, `mise run lint` and `mise run format`, then commit the regenerated `src/` with the change; CI (`mise run verify`) fails on stale output.
+- Parsers use ABI 15 (`tree-sitter generate --abi 15`) with one tree-sitter CLI version, the latest release, in every grammar. Upgrade all grammars together and release each.
+- A parser too large for GitHub's 100 MB limit is compacted and committed (`tree-sitter-sql`) or, if it still does not fit, left uncommitted with `grammar.json`, `node-types.json` and the scanner checked for staleness (`tree-sitter-abl`).
+- Scanner state is capped at 1024 bytes: `serialize` returns what it wrote and never writes past it, `deserialize` resets all state, and deeply nested input gives a parse error, not an abort. A memory-safety fix gets a corpus case that fails without it where input can reach it.
+- Run `mise run test`, `mise run lint` and `mise run format`, then commit the regenerated `src/` with the change; CI fails on stale or uncommitted output (`mise run verify`, then an untracked-file check on `src/`).
 - Never rewrite or force-push `main`: consumers pin commits by SHA.
-- Releases are GitHub tags and releases only, never a package registry. Raise `metadata.version` in `tree-sitter.json` in the change to release (patch: parse fix; minor: new syntax; major, or minor before 1.0: node names or tree shape change). CI tags and releases it once checks pass on `main`. Never tag by hand or move a released tag.
+- Releases are GitHub tags and releases only, never a package registry. Raise `metadata.version` in `tree-sitter.json` in the change to release (patch: parse fix; minor: new syntax; major, or minor before 1.0: node names or tree shape change). CI tags and releases it once checks pass on `main`. The version must be higher than every existing tag, upstream's included. Never tag by hand or move a released tag.
 - CI and tool versions are identical across grammars: change them in `dot-github/.github/workflows/`, not in one repository.
+- A CI job that fails with "not acquired by Runner" is GitHub macOS capacity: `gh run rerun <id> --failed`. Poll with `gh run watch --interval 60`; the API rate limit is shared by all agents.
 - Write `mise.lock` with the mise version CI installs (pinned in `xberg-io/actions/setup-mise`): `mise x github:jdx/mise@<version> -- mise lock`, after `mise trust` with that same binary. A newer mise writes a format CI cannot read.
 - `tree-sitter-language-pack` consumes these grammars. Its pins are its owner's to change: do not edit that repository from here.

@@ -14,7 +14,7 @@ x-ai-rulez:
 
 ## License
 
-Check `LICENSE` and every vendored file, the scanner included. Stop if the license is not on the accepted list in the
+Check `LICENSE` and every source file for its own terms, the scanner and helpers included (search for `license`, `stackoverflow`, `adapted from`, `copied from`). Stop if the license is not on the accepted list in the
 `grammar-maintenance` rule. We cannot relicense code others hold the copyright to:
 
 | Upstream license | `LICENSE` | Also keep | `metadata.license` |
@@ -24,7 +24,8 @@ Check `LICENSE` and every vendored file, the scanner included. Stop if the licen
 | 0BSD, Unlicense, CC0-1.0 | MIT, ours | nothing | `MIT` |
 | Apache-2.0, BSD, ISC | MIT for our changes | `LICENSE-<SPDX id>` and `NOTICE`, unchanged | both, `Apache-2.0 AND MIT` |
 
-Our line is `Copyright (c) <year> Grammar Grove contributors`. With more than one license, the README says what covers
+Our line is `Copyright (c) <year> Grammar Grove contributors`. Code or queries carried from another project keep
+that project's copyright line too. With more than one license, the README says what covers
 what.
 
 ## Steps
@@ -39,7 +40,7 @@ what.
    `grammar.js` needs it (ES modules), and a script only if CI or a consumer runs it.
 6. Copy `mise.toml`, `mise.lock`, `toolchains.toml`, `poly.toml`, `.gitignore`, `.gitattributes`, `.editorconfig`,
    the CI workflow and `README.md` from `tree-sitter-c`, then adapt the README. Write `LICENSE` as above and
-   set `metadata.version` one patch above upstream's.
+   set `metadata.version` higher than upstream's version and every existing tag.
 7. `mise run format`, `mise run lint`, `mise run test`, commit, `mise run verify`.
 8. Issues on, wiki and projects off, labels `bug`, `grammar-request`, `upstream-sync` only.
 9. Register in the polyrepo: `repos.txt`, `upstreams.toml`, the `poly.toml` discovery excludes, the README table, and
@@ -54,5 +55,6 @@ what.
    `git fetch https://github.com/<owner>/<repo>.git pull/<number>/head`, then
    `git merge --no-ff FETCH_HEAD -m "merge: upstream #<number>, <title>"`.
 4. Take either side of `src/` conflicts and regenerate, add a corpus case if there is none, run `mise run test`.
-   Abandon a merge whose failures you cannot fix.
+   Abandon a merge whose failures you cannot fix or that regresses input which parsed before; try a few realistic
+   samples, since upstream corpora often miss it. Unreviewed upstream pull requests need the most care.
 5. Record the numbers in `merged_prs` for the grammar in `upstreams.toml`.
