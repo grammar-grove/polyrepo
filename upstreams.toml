@@ -509,3 +509,10 @@ upstream = "https://github.com/nedpals/tree-sitter-v"
 branch = "master"
 forked_at = "fee18d64a51127b32a221a56509f77c942d9923f"
 synced = "fee18d64a51127b32a221a56509f77c942d9923f"
+
+[tree-sitter-less]
+upstream = "https://github.com/rhino1998/tree-sitter-less"
+branch = "master"
+fresh = true
+forked_at = "2bd739e106a3485bca210cf7b6d25ba09fd10dff"
+synced = "2bd739e106a3485bca210cf7b6d25ba09fd10dff"
