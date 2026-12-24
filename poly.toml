@@ -88,3 +88,7 @@ hooks = ["ai-rulez-validate"]
 # abl is a language name, not a misspelling. ~keep
 [engines.typos.extend_words]
 abl = "abl"
+
+# mise passes usage_* variables in lower case, and task output is printed. ~keep
+[per_file_ignores]
+"mise-tasks/**" = ["SIM112", "T201"]
