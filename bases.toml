@@ -5,7 +5,7 @@
 [[base]]
 repo = "tree-sitter-nqc"
 source = "tree-sitter-c"
-rev = "19dc78dd03d4fc15d45f32e0ed5776130c639282"
+rev = "4c83205f89a80ac16779267fdf19ab51a6b23d45"
 path = "grammar.js"
 into = "grammar/c.js"
 
@@ -15,3 +15,66 @@ source = "https://github.com/tree-sitter/tree-sitter-python"
 rev = "293fdc02038ee2bf0e2e206711b69c90ac0d413f"
 path = "grammar.js"
 into = "grammar/python.js"
+
+[[base]]
+repo = "tree-sitter-vue"
+source = "tree-sitter-html"
+rev = "5d85500045a6ebf694c1e692132802740ac65d8c"
+path = "grammar.js"
+into = "grammar/html.js"
+
+[[base]]
+repo = "tree-sitter-vue"
+source = "tree-sitter-html"
+rev = "5d85500045a6ebf694c1e692132802740ac65d8c"
+path = "src/scanner.c"
+into = "src/html/scanner.c"
+
+[[base]]
+repo = "tree-sitter-vue"
+source = "tree-sitter-html"
+rev = "5d85500045a6ebf694c1e692132802740ac65d8c"
+path = "src/tag.h"
+into = "src/html/tag.h"
+
+[[base]]
+repo = "tree-sitter-objc"
+source = "tree-sitter-c"
+rev = "4c83205f89a80ac16779267fdf19ab51a6b23d45"
+path = "grammar.js"
+into = "grammar/c.js"
+
+[[base]]
+repo = "tree-sitter-svelte"
+source = "tree-sitter-html"
+rev = "5d85500045a6ebf694c1e692132802740ac65d8c"
+path = "grammar.js"
+into = "grammar/html.js"
+
+[[base]]
+repo = "tree-sitter-svelte"
+source = "tree-sitter-html"
+rev = "5d85500045a6ebf694c1e692132802740ac65d8c"
+path = "src/scanner.c"
+into = "src/html/scanner.c"
+
+[[base]]
+repo = "tree-sitter-svelte"
+source = "tree-sitter-html"
+rev = "5d85500045a6ebf694c1e692132802740ac65d8c"
+path = "src/tag.h"
+into = "src/html/tag.h"
+
+[[base]]
+repo = "tree-sitter-hlsl"
+source = "tree-sitter-c"
+rev = "4c83205f89a80ac16779267fdf19ab51a6b23d45"
+path = "grammar.js"
+into = "grammar/c.js"
+
+[[base]]
+repo = "tree-sitter-hlsl"
+source = "https://github.com/tree-sitter/tree-sitter-cpp"
+rev = "70095df84e82f9d022ed884aaf6d002dca0cc11d"
+path = "grammar.js"
+into = "grammar/cpp.js"
