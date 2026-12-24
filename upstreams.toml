@@ -13,6 +13,7 @@ upstream = "https://github.com/tree-sitter/tree-sitter-c"
 branch = "master"
 forked_at = "b780e47fc780ddc8da13afa35a3f4ed5c157823d"
 synced = "d15369af3cb6031badc69eb02c809f5894bd6234"
+merged_prs = [258, 284, 306, 314, 322, 325, 331, 333, 340]
 
 [tree-sitter-dockerfile]
 upstream = "https://github.com/camdencheek/tree-sitter-dockerfile"
