@@ -4,7 +4,7 @@
 version = 1
 ai_rulez_version = '5.20.0'
 scope = 'all'
-tree = 'sha256:578078dc656caea79cc7b6af640dc3ec3d29812aec2b6b53df0c0c1253b202fe'
+tree = 'sha256:6dcbcb1bb16365c3d85fd7469ec0fc04fe55f74bf29abcb06a79ee1b403f313b'
 
 [[include]]
 name = 'xberg-core'
@@ -164,7 +164,7 @@ digest = 'sha256:83a3a43c4627dedeef95468a84219d3bd7e8212632095b93d28a898a146abe0
 kind = 'rule'
 id = 'grammar-maintenance'
 path = 'rules/grammar-maintenance.md'
-digest = 'sha256:ff19fc0054c5b0070bf27fa17cca80442dab568bc0a8b73a1eada007f2037dfc'
+digest = 'sha256:eb7b45c358e8b19a4ce21e3b12b751f6d19a06d7fbeadb5d91b041ff798fe0c9'
 
 [[item]]
 kind = 'rule'
