@@ -522,3 +522,10 @@ branch = "master"
 fresh = true
 forked_at = "2bd739e106a3485bca210cf7b6d25ba09fd10dff"
 synced = "2bd739e106a3485bca210cf7b6d25ba09fd10dff"
+
+[tree-sitter-systemrdl]
+upstream = "https://github.com/SystemRDL/tree-sitter-systemrdl"
+branch = "master"
+fresh = true
+forked_at = "2c27e329f7724e39f40439e68e22133e285a3e3b"
+synced = "2c27e329f7724e39f40439e68e22133e285a3e3b"

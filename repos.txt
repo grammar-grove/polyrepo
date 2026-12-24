@@ -64,6 +64,7 @@ tree-sitter-sml git@github.com:grammar-grove/tree-sitter-sml.git
 tree-sitter-snakemake git@github.com:grammar-grove/tree-sitter-snakemake.git
 tree-sitter-sql git@github.com:grammar-grove/tree-sitter-sql.git
 tree-sitter-squirrel git@github.com:grammar-grove/tree-sitter-squirrel.git
+tree-sitter-systemrdl git@github.com:grammar-grove/tree-sitter-systemrdl.git
 tree-sitter-systemtap git@github.com:grammar-grove/tree-sitter-systemtap.git
 tree-sitter-tlaplus git@github.com:grammar-grove/tree-sitter-tlaplus.git
 tree-sitter-tmux git@github.com:grammar-grove/tree-sitter-tmux.git
