@@ -14,6 +14,8 @@ x-ai-rulez:
 - `upstreams.toml`: where each grammar was forked from and the last upstream commit merged
 - `mise.toml`, `mise-tasks/`: root-only tasks (`setup:*`, `repos:*`, `upstream:status`, `worktree:*`, `ai-rulez:*`, `lint`,
   `format`); grammar development tasks live in each grammar repository
+- `templates/`: the shared grammar files (`grammar/`) and the per-repository exceptions (`overrides/`), applied by
+  `grammars:sync`
 - `.ai-rulez/`: governance for the whole workspace; grammar repositories carry none of their own
 - `tree-sitter-<language>/`: one grammar each (`grammar.js`, `src/`, `queries/`, `test/`)
 - `dot-github/`: organization profile, brand assets, issue forms and the CI workflow every grammar calls

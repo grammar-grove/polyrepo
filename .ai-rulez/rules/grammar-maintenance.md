@@ -17,7 +17,8 @@ x-ai-rulez:
 - Run `mise run test`, `mise run lint` and `mise run format`, then commit the regenerated `src/` with the change; CI fails on stale or uncommitted output (`mise run verify`, then an untracked-file check on `src/`).
 - Never rewrite or force-push `main`: consumers pin commits by SHA.
 - Releases are GitHub tags and releases only, never a package registry. Raise `metadata.version` in `tree-sitter.json` in the change to release (patch: parse fix; minor: new syntax; major, or minor before 1.0: node names or tree shape change). CI tags and releases it once checks pass on `main`. The version must be higher than every existing tag, upstream's included. Never tag by hand or move a released tag.
-- CI and tool versions are identical across grammars: change them in `dot-github/.github/workflows/`, not in one repository.
+- CI, tool versions and lint, editor and git settings are identical across grammars. Edit `templates/grammar/` and run `mise run grammars:sync`, never a shared file in one repository; a repository that must differ gets the whole file under `templates/overrides/<repo>/`. CI itself lives in `dot-github/.github/workflows/`.
+- Upgrade the CLI or ABI with `mise run grammars:upgrade <cli> <abi>`, then review, commit and push each repository.
 - A CI job that fails with "not acquired by Runner" is GitHub macOS capacity: `gh run rerun <id> --failed`. Poll with `gh run watch --interval 60`; the API rate limit is shared by all agents.
 - Write `mise.lock` with the mise version CI installs (pinned in `xberg-io/actions/setup-mise`): `mise x github:jdx/mise@<version> -- mise lock`, after `mise trust` with that same binary. A newer mise writes a format CI cannot read.
 - `tree-sitter-language-pack` consumes these grammars. Its pins are its owner's to change: do not edit that repository from here.

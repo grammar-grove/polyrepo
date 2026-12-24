@@ -2,6 +2,7 @@ required_version = ">=0.36.0"
 
 [discovery]
 exclude = [
+  "templates/**",
   ".worktrees/**",
   "dot-github/**",
   "tree-sitter-*/**",
