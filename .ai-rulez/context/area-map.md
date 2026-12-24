@@ -12,6 +12,7 @@ x-ai-rulez:
 
 - `repos.txt`: the repositories this workspace clones, all under `github.com/grammar-grove`
 - `upstreams.toml`: where each grammar was forked from and the last upstream commit merged
+- `bases.toml`: the grammar files vendored from another repository, written and checked by `grammars:sync`
 - `mise.toml`, `mise-tasks/`: root-only tasks (`setup:*`, `repos:*`, `upstream:status`, `worktree:*`, `ai-rulez:*`, `lint`,
   `format`); grammar development tasks live in each grammar repository
 - `templates/`: the shared grammar files (`grammar/`) and the per-repository exceptions (`overrides/`), applied by

@@ -7,6 +7,9 @@ import subprocess
 import sys
 import tomllib
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "grammars"))
+import sync
+
 config = pathlib.Path(os.environ["MISE_CONFIG_ROOT"])
 
 
@@ -34,6 +37,21 @@ for name, entry in tomllib.loads((config / "upstreams.toml").read_text()).items(
         continue
     count = len(pending.splitlines())
     sys.stdout.write(f"{name}: {count} upstream commit(s) not merged\n")
+    for line in pending.splitlines():
+        sys.stdout.write(f"    {line}\n")
+# A base is behind when its source file changed on the default branch since the vendored commit. ~keep
+for entry in sync.bases():
+    name = f"{entry['repo']}/{entry['into']}"
+    repo, remote = sync.source_repo(root, entry["source"])
+    try:
+        git(repo, "fetch", "--quiet", "--no-tags", remote, "HEAD")
+        pending = git(repo, "log", "--oneline", f"{entry['rev']}..FETCH_HEAD", "--", entry["path"])
+    except (OSError, subprocess.CalledProcessError) as error:
+        failed.append(name)
+        sys.stderr.write(f"{name}: {getattr(error, 'stderr', error)}\n")
+        continue
+    count = len(pending.splitlines())
+    sys.stdout.write(f"{name}: base {entry['source']} has {count} newer commit(s) to {entry['path']}\n")
     for line in pending.splitlines():
         sys.stdout.write(f"    {line}\n")
 sys.exit(1 if failed else 0)

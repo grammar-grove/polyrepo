@@ -1,0 +1,17 @@
+# Grammar files that a grammar extends and that another repository owns. `mise run grammars:sync` writes each one with a
+# provenance header, `--check` fails on any difference and `mise run upstream:status` lists sources that moved past rev.
+# `source` is a grammar-grove repository or a git URL; `rev` is a full commit SHA, raised only by hand. ~keep
+
+[[base]]
+repo = "tree-sitter-nqc"
+source = "tree-sitter-c"
+rev = "19dc78dd03d4fc15d45f32e0ed5776130c639282"
+path = "grammar.js"
+into = "grammar/c.js"
+
+[[base]]
+repo = "tree-sitter-snakemake"
+source = "https://github.com/tree-sitter/tree-sitter-python"
+rev = "293fdc02038ee2bf0e2e206711b69c90ac0d413f"
+path = "grammar.js"
+into = "grammar/python.js"
