@@ -57,6 +57,8 @@ def main() -> int:
     ci_mise = ["mise", "x", f"github:jdx/mise@{mise}", "--", "mise"]
     for path in retarget(cli, abi):
         folder = path.parent
+        if not (folder / "mise.lock").is_file():
+            continue  # this override shares the template lock file
         if not (run(folder, *ci_mise, "trust", "-q") and run(folder, *ci_mise, "lock")):
             sys.exit(f"{folder}: could not write mise.lock")
     # An override without its own lock file uses the shared one.

@@ -7,6 +7,7 @@ upstream = "https://github.com/tree-sitter/tree-sitter-bash"
 branch = "master"
 forked_at = "a06c2e4415e9bc0346c6b86d401879ffb44058f7"
 synced = "a06c2e4415e9bc0346c6b86d401879ffb44058f7"
+merged_prs = [369, 358, 348, 335, 360, 307, 326, 353, 356, 355, 359, 332, 322, 330, 368]
 
 [tree-sitter-c]
 upstream = "https://github.com/tree-sitter/tree-sitter-c"
@@ -21,18 +22,21 @@ branch = "main"
 forked_at = "971acdd908568b4531b0ba28a445bf0bb720aba5"
 synced = "971acdd908568b4531b0ba28a445bf0bb720aba5"
 # Also merged: https://github.com/TheAuditorTool/tree-sitter-dockerfile at 33df056e1e6652b1f3e9b7636f40da0d3b1b0949.
+merged_prs = [58, 72, 74]
 
 [tree-sitter-make]
 upstream = "https://github.com/alemuller/tree-sitter-make"
 branch = "main"
 forked_at = "a4b9187417d6be349ee5fd4b6e77b4172c6827dd"
 synced = "a4b9187417d6be349ee5fd4b6e77b4172c6827dd"
+merged_prs = [31, 35]
 
 [tree-sitter-sql]
 upstream = "https://github.com/DerekStride/tree-sitter-sql"
 branch = "main"
 forked_at = "4cd7224bfcf1fee23227c4d626760341c9b26772"
 synced = "6d4b4c1d6000050a2dc6c3fb33b30cfdd8ae6a97"
+merged_prs = [425, 429, 431, 432, 433, 439, 440, 442]
 
 [tree-sitter-graphql]
 upstream = "https://github.com/bkegley/tree-sitter-graphql"
@@ -167,4 +171,3 @@ upstream = "https://github.com/usagi-coffee/tree-sitter-abl"
 branch = "master"
 forked_at = "0caa50726a3006eba419eabc30892d0d7944cd86"
 synced = "0caa50726a3006eba419eabc30892d0d7944cd86"
-merged_prs = [141]
