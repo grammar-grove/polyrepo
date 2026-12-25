@@ -92,6 +92,7 @@ tree-sitter-re2c git@github.com:grammar-grove/tree-sitter-re2c.git
 tree-sitter-reason git@github.com:grammar-grove/tree-sitter-reason.git
 tree-sitter-ron git@github.com:grammar-grove/tree-sitter-ron.git
 tree-sitter-ruby git@github.com:grammar-grove/tree-sitter-ruby.git
+tree-sitter-rust git@github.com:grammar-grove/tree-sitter-rust.git
 tree-sitter-scss git@github.com:grammar-grove/tree-sitter-scss.git
 tree-sitter-sml git@github.com:grammar-grove/tree-sitter-sml.git
 tree-sitter-snakemake git@github.com:grammar-grove/tree-sitter-snakemake.git

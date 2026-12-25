@@ -819,3 +819,10 @@ branch = "master"
 forked_at = "26855eabccb19c6abf499fbc5b8dc7cc9ab8bc64"
 synced = "26855eabccb19c6abf499fbc5b8dc7cc9ab8bc64"
 merged_prs = [320, 327, 331, 351, 354, 360, 364, 365, 366, 371]
+
+[tree-sitter-rust]
+upstream = "https://codeberg.org/grammar-orchard/tree-sitter-rust-orchard"
+branch = "main"
+forked_at = "3297489d7186eecf07e6a025492ff54c2fc8a6dc"
+synced = "3297489d7186eecf07e6a025492ff54c2fc8a6dc"
+merged_prs = [256, 264, 271, 272, 275, 278, 279, 280, 281, 282, 283, 294, 295, 297, 298, 299, 301, 304, 305, 312, 316, 317, 319, 324]
