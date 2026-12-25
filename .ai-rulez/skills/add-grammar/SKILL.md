@@ -51,7 +51,8 @@ what.
 1. `gh pr list -R <owner>/<repo> --state open --limit 200`.
 2. Read each diff before running anything from it: `tree-sitter generate` executes `grammar.js` as JavaScript and
    compiles `scanner.c`. Skip pull requests that only touch bindings, packaging or CI, and ones you cannot justify.
-3. Merge with the authors' commits intact, never squashed, rebased or retyped:
+3. Merge with the authors' commits intact, AI author or co-author lines included (owner's decision: the
+   `no-ai-signatures` rule covers only our own commits), never squashed, rebased or retyped:
    `git fetch https://github.com/<owner>/<repo>.git pull/<number>/head`, then
    `git merge --no-ff FETCH_HEAD -m "merge: upstream #<number>, <title>"`.
 4. Take either side of `src/` conflicts and regenerate, add a corpus case if there is none, run `mise run test`.
