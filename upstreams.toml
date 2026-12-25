@@ -862,3 +862,17 @@ branch = "master"
 forked_at = "4d04632a3a398b78af52e83be074883e722f40be"
 synced = "4d04632a3a398b78af52e83be074883e722f40be"
 merged_prs = [18]
+
+[tree-sitter-xml]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-xml"
+branch = "master"
+forked_at = "5000ae8f22d11fbe93939b05c1e37cf21117162d"
+synced = "5000ae8f22d11fbe93939b05c1e37cf21117162d"
+merged_prs = [30]
+
+[tree-sitter-rst]
+upstream = "https://github.com/stsewd/tree-sitter-rst"
+branch = "master"
+forked_at = "a60f1070b824cb8bb8409b4b6d7da0d07997c30e"
+synced = "a60f1070b824cb8bb8409b4b6d7da0d07997c30e"
+merged_prs = [124]

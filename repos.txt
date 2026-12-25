@@ -95,6 +95,7 @@ tree-sitter-re2c git@github.com:grammar-grove/tree-sitter-re2c.git
 tree-sitter-reason git@github.com:grammar-grove/tree-sitter-reason.git
 tree-sitter-requirements git@github.com:grammar-grove/tree-sitter-requirements.git
 tree-sitter-ron git@github.com:grammar-grove/tree-sitter-ron.git
+tree-sitter-rst git@github.com:grammar-grove/tree-sitter-rst.git
 tree-sitter-ruby git@github.com:grammar-grove/tree-sitter-ruby.git
 tree-sitter-rust git@github.com:grammar-grove/tree-sitter-rust.git
 tree-sitter-scss git@github.com:grammar-grove/tree-sitter-scss.git
@@ -123,6 +124,7 @@ tree-sitter-vue git@github.com:grammar-grove/tree-sitter-vue.git
 tree-sitter-wgsl git@github.com:grammar-grove/tree-sitter-wgsl.git
 tree-sitter-wolfram git@github.com:grammar-grove/tree-sitter-wolfram.git
 tree-sitter-xit git@github.com:grammar-grove/tree-sitter-xit.git
+tree-sitter-xml git@github.com:grammar-grove/tree-sitter-xml.git
 tree-sitter-xquery git@github.com:grammar-grove/tree-sitter-xquery.git
 tree-sitter-yaml git@github.com:grammar-grove/tree-sitter-yaml.git
 tree-sitter-yul git@github.com:grammar-grove/tree-sitter-yul.git
