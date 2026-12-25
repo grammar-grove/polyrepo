@@ -682,3 +682,62 @@ upstream = "https://github.com/repowise-dev/tree-sitter-vb-dotnet"
 branch = "main"
 forked_at = "4e002ba8c6438842e18fa067b6d592885c13e8f9"
 synced = "4e002ba8c6438842e18fa067b6d592885c13e8f9"
+
+[tree-sitter-astro]
+upstream = "https://github.com/virchau13/tree-sitter-astro"
+branch = "master"
+fresh = true
+forked_at = "213f6e6973d9b456c6e50e86f19f66877e7ef0ee"
+synced = "213f6e6973d9b456c6e50e86f19f66877e7ef0ee"
+merged_prs = [41]
+
+[tree-sitter-commonlisp]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-commonlisp"
+branch = "master"
+fresh = true
+forked_at = "32323509b3d9fe96607d151c2da2c9009eb13a2f"
+synced = "32323509b3d9fe96607d151c2da2c9009eb13a2f"
+merged_prs = [49, 53, 55, 56]
+
+[tree-sitter-glsl]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-glsl"
+branch = "master"
+fresh = true
+forked_at = "24a6c8ef698e4480fecf8340d771fbcb5de8fbb4"
+synced = "24a6c8ef698e4480fecf8340d771fbcb5de8fbb4"
+
+[tree-sitter-javascript]
+upstream = "https://github.com/tree-sitter/tree-sitter-javascript"
+branch = "master"
+forked_at = "58404d8cf191d69f2674a8fd507bd5776f46cb11"
+synced = "58404d8cf191d69f2674a8fd507bd5776f46cb11"
+merged_prs = [378]
+
+[tree-sitter-jq]
+upstream = "https://github.com/flurie/tree-sitter-jq"
+branch = "main"
+fresh = true
+forked_at = "c204e36d2c3c6fce1f57950b12cabcc24e5cc4d9"
+synced = "c204e36d2c3c6fce1f57950b12cabcc24e5cc4d9"
+merged_prs = [6, 7, 9]
+
+[tree-sitter-mail]
+upstream = "https://codeberg.org/ficd/tree-sitter-mail"
+branch = "master"
+fresh = true
+forked_at = "5eddbfdbec4c893182c79047499901c196332e78"
+synced = "5eddbfdbec4c893182c79047499901c196332e78"
+
+[tree-sitter-ruby]
+upstream = "https://github.com/tree-sitter/tree-sitter-ruby"
+branch = "master"
+forked_at = "ad907a69da0c8a4f7a943a7fe012712208da6dee"
+synced = "ad907a69da0c8a4f7a943a7fe012712208da6dee"
+merged_prs = [282, 315, 316]
+
+[tree-sitter-typescript]
+upstream = "https://github.com/tree-sitter/tree-sitter-typescript"
+branch = "master"
+forked_at = "75b3874edb2dc714fb1fd77a32013d0f8699989f"
+synced = "75b3874edb2dc714fb1fd77a32013d0f8699989f"
+merged_prs = [361, 358, 385, 365, 342, 374]

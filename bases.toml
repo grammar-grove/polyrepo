@@ -19,21 +19,21 @@ into = "grammar/python.js"
 [[base]]
 repo = "tree-sitter-vue"
 source = "tree-sitter-html"
-rev = "5d85500045a6ebf694c1e692132802740ac65d8c"
+rev = "457a9b3865bfde60e9c788ffb456060e45ff6586"
 path = "grammar.js"
 into = "grammar/html.js"
 
 [[base]]
 repo = "tree-sitter-vue"
 source = "tree-sitter-html"
-rev = "5d85500045a6ebf694c1e692132802740ac65d8c"
+rev = "457a9b3865bfde60e9c788ffb456060e45ff6586"
 path = "src/scanner.c"
 into = "src/html/scanner.c"
 
 [[base]]
 repo = "tree-sitter-vue"
 source = "tree-sitter-html"
-rev = "5d85500045a6ebf694c1e692132802740ac65d8c"
+rev = "457a9b3865bfde60e9c788ffb456060e45ff6586"
 path = "src/tag.h"
 into = "src/html/tag.h"
 
@@ -47,21 +47,21 @@ into = "grammar/c.js"
 [[base]]
 repo = "tree-sitter-svelte"
 source = "tree-sitter-html"
-rev = "5d85500045a6ebf694c1e692132802740ac65d8c"
+rev = "457a9b3865bfde60e9c788ffb456060e45ff6586"
 path = "grammar.js"
 into = "grammar/html.js"
 
 [[base]]
 repo = "tree-sitter-svelte"
 source = "tree-sitter-html"
-rev = "5d85500045a6ebf694c1e692132802740ac65d8c"
+rev = "457a9b3865bfde60e9c788ffb456060e45ff6586"
 path = "src/scanner.c"
 into = "src/html/scanner.c"
 
 [[base]]
 repo = "tree-sitter-svelte"
 source = "tree-sitter-html"
-rev = "5d85500045a6ebf694c1e692132802740ac65d8c"
+rev = "457a9b3865bfde60e9c788ffb456060e45ff6586"
 path = "src/tag.h"
 into = "src/html/tag.h"
 
@@ -78,3 +78,31 @@ source = "https://github.com/tree-sitter/tree-sitter-cpp"
 rev = "70095df84e82f9d022ed884aaf6d002dca0cc11d"
 path = "grammar.js"
 into = "grammar/cpp.js"
+
+[[base]]
+repo = "tree-sitter-glsl"
+source = "tree-sitter-c"
+rev = "4c83205f89a80ac16779267fdf19ab51a6b23d45"
+path = "grammar.js"
+into = "grammar/c.js"
+
+[[base]]
+repo = "tree-sitter-astro"
+source = "tree-sitter-html"
+rev = "6980ea967caf4bff4da37355ba0206b1dc24aea1"
+path = "grammar.js"
+into = "grammar/html.js"
+
+[[base]]
+repo = "tree-sitter-commonlisp"
+source = "https://github.com/theHamsta/tree-sitter-clojure"
+rev = "95c7959c461406381b42113dcf4591008c663d21"
+path = "grammar.js"
+into = "grammar/clojure.js"
+
+[[base]]
+repo = "tree-sitter-typescript"
+source = "tree-sitter-javascript"
+rev = "28351cd36048b3d21fdd3312e2b807a08e4ee840"
+path = "grammar.js"
+into = "grammar/javascript.js"
