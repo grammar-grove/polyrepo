@@ -826,3 +826,25 @@ branch = "main"
 forked_at = "3297489d7186eecf07e6a025492ff54c2fc8a6dc"
 synced = "3297489d7186eecf07e6a025492ff54c2fc8a6dc"
 merged_prs = [256, 264, 271, 272, 275, 278, 279, 280, 281, 282, 283, 294, 295, 297, 298, 299, 301, 304, 305, 312, 316, 317, 319, 324]
+
+[tree-sitter-hcl]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-hcl"
+branch = "main"
+fresh = true
+forked_at = "64ad62785d442eb4d45df3a1764962dafd5bc98b"
+synced = "64ad62785d442eb4d45df3a1764962dafd5bc98b"
+merged_prs = [79]
+
+[tree-sitter-starlark]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-starlark"
+branch = "master"
+forked_at = "5654e4512e83f3a3f7dfab3de80715c1e2eea4a4"
+synced = "5654e4512e83f3a3f7dfab3de80715c1e2eea4a4"
+merged_prs = [11]
+
+[tree-sitter-requirements]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-requirements"
+branch = "master"
+forked_at = "2c3bb291f497258ba417d052faa14a2dfee6d401"
+synced = "2c3bb291f497258ba417d052faa14a2dfee6d401"
+merged_prs = [11]

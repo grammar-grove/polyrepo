@@ -41,6 +41,7 @@ tree-sitter-graphql git@github.com:grammar-grove/tree-sitter-graphql.git
 tree-sitter-hack git@github.com:grammar-grove/tree-sitter-hack.git
 tree-sitter-hare git@github.com:grammar-grove/tree-sitter-hare.git
 tree-sitter-haskell-persistent git@github.com:grammar-grove/tree-sitter-haskell-persistent.git
+tree-sitter-hcl git@github.com:grammar-grove/tree-sitter-hcl.git
 tree-sitter-hjson git@github.com:grammar-grove/tree-sitter-hjson.git
 tree-sitter-hlsl git@github.com:grammar-grove/tree-sitter-hlsl.git
 tree-sitter-hoon git@github.com:grammar-grove/tree-sitter-hoon.git
@@ -90,6 +91,7 @@ tree-sitter-purescript git@github.com:grammar-grove/tree-sitter-purescript.git
 tree-sitter-python git@github.com:grammar-grove/tree-sitter-python.git
 tree-sitter-re2c git@github.com:grammar-grove/tree-sitter-re2c.git
 tree-sitter-reason git@github.com:grammar-grove/tree-sitter-reason.git
+tree-sitter-requirements git@github.com:grammar-grove/tree-sitter-requirements.git
 tree-sitter-ron git@github.com:grammar-grove/tree-sitter-ron.git
 tree-sitter-ruby git@github.com:grammar-grove/tree-sitter-ruby.git
 tree-sitter-rust git@github.com:grammar-grove/tree-sitter-rust.git
@@ -100,6 +102,7 @@ tree-sitter-sparql git@github.com:grammar-grove/tree-sitter-sparql.git
 tree-sitter-sql git@github.com:grammar-grove/tree-sitter-sql.git
 tree-sitter-sql-bigquery git@github.com:grammar-grove/tree-sitter-sql-bigquery.git
 tree-sitter-squirrel git@github.com:grammar-grove/tree-sitter-squirrel.git
+tree-sitter-starlark git@github.com:grammar-grove/tree-sitter-starlark.git
 tree-sitter-svelte git@github.com:grammar-grove/tree-sitter-svelte.git
 tree-sitter-systemrdl git@github.com:grammar-grove/tree-sitter-systemrdl.git
 tree-sitter-systemtap git@github.com:grammar-grove/tree-sitter-systemtap.git
