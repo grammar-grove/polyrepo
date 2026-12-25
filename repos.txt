@@ -60,6 +60,8 @@ tree-sitter-koka git@github.com:grammar-grove/tree-sitter-koka.git
 tree-sitter-koto git@github.com:grammar-grove/tree-sitter-koto.git
 tree-sitter-less git@github.com:grammar-grove/tree-sitter-less.git
 tree-sitter-linkerscript git@github.com:grammar-grove/tree-sitter-linkerscript.git
+tree-sitter-lua git@github.com:grammar-grove/tree-sitter-lua.git
+tree-sitter-luadoc git@github.com:grammar-grove/tree-sitter-luadoc.git
 tree-sitter-luap git@github.com:grammar-grove/tree-sitter-luap.git
 tree-sitter-luau git@github.com:grammar-grove/tree-sitter-luau.git
 tree-sitter-mail git@github.com:grammar-grove/tree-sitter-mail.git

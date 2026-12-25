@@ -848,3 +848,17 @@ branch = "master"
 forked_at = "2c3bb291f497258ba417d052faa14a2dfee6d401"
 synced = "2c3bb291f497258ba417d052faa14a2dfee6d401"
 merged_prs = [11]
+
+[tree-sitter-lua]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-lua"
+branch = "main"
+forked_at = "10fe0054734eec83049514ea2e718b2a56acd0c9"
+synced = "10fe0054734eec83049514ea2e718b2a56acd0c9"
+merged_prs = [80, 83, 87]
+
+[tree-sitter-luadoc]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-luadoc"
+branch = "master"
+forked_at = "4d04632a3a398b78af52e83be074883e722f40be"
+synced = "4d04632a3a398b78af52e83be074883e722f40be"
+merged_prs = [18]
