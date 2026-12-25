@@ -21,7 +21,7 @@ SHARED = ROOT / "templates" / "grammar"
 OVERRIDES = ROOT / "templates" / "overrides"
 CACHE = ROOT / "reports" / "bases"
 BASE_KEYS = {"repo", "source", "rev", "path", "into"}
-LICENSE_NAMES = ("LICENSE", "LICENSE.md", "LICENSE.txt", "COPYING")
+LICENSE_NAMES = ("LICENSE", "LICENSE.md", "LICENSE.txt", "COPYING", "COPYING.txt")
 # A phrase of each accepted license text, after whitespace is collapsed. ~keep
 PERMISSIVE = {
     "MIT": "Permission is hereby granted, free of charge, to any person obtaining a copy",
@@ -99,7 +99,9 @@ def vendored(entry: dict[str, str]) -> bytes:
     kind, copyrights = license_of(repo, rev)
     # A line such as "Copyright ... (queries/tags.scm)" covers only the file it names. ~keep
     copyrights = [line for line in copyrights if not line.endswith(")") or line.endswith(f"({path})")]
-    if not copyrights:
+    # CC0 dedicates the work to the public domain, so it names no holder whose line must be kept. ~keep
+    dedicated = kind == "CC0-1.0" and not copyrights
+    if not copyrights and not dedicated:
         raise ValueError(f"{entry['source']}: no copyright line covers {path}")
     child = (ROOT / entry["repo"] / "LICENSE").read_text()
     missing = [line for line in copyrights if line not in child]
@@ -109,7 +111,7 @@ def vendored(entry: dict[str, str]) -> bytes:
         f"Vendored from {source_url(entry['source'])} ({path})",
         f"at {rev} by grammar-grove's grammars:sync. Do not edit: change grammar.js.",
         *copyrights,
-        f"{kind} license, see ../LICENSE.",
+        f"{kind} public domain dedication." if dedicated else f"{kind} license, see ../LICENSE.",
     ]
     return "".join(f"// {line} ~keep\n" for line in header).encode() + b"\n" + git(repo, "show", f"{rev}:{path}")
 
