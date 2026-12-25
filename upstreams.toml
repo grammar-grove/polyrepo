@@ -812,3 +812,10 @@ branch = "main"
 forked_at = "deb14f05e75b2e11a6c07879c678df84e73a5511"
 synced = "deb14f05e75b2e11a6c07879c678df84e73a5511"
 merged_prs = [4]
+
+[tree-sitter-python]
+upstream = "https://github.com/tree-sitter/tree-sitter-python"
+branch = "master"
+forked_at = "26855eabccb19c6abf499fbc5b8dc7cc9ab8bc64"
+synced = "26855eabccb19c6abf499fbc5b8dc7cc9ab8bc64"
+merged_prs = [320, 327, 331, 351, 354, 360, 364, 365, 366, 371]

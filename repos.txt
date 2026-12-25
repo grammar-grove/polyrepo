@@ -87,6 +87,7 @@ tree-sitter-proverif git@github.com:grammar-grove/tree-sitter-proverif.git
 tree-sitter-prql git@github.com:grammar-grove/tree-sitter-prql.git
 tree-sitter-puppet git@github.com:grammar-grove/tree-sitter-puppet.git
 tree-sitter-purescript git@github.com:grammar-grove/tree-sitter-purescript.git
+tree-sitter-python git@github.com:grammar-grove/tree-sitter-python.git
 tree-sitter-re2c git@github.com:grammar-grove/tree-sitter-re2c.git
 tree-sitter-reason git@github.com:grammar-grove/tree-sitter-reason.git
 tree-sitter-ron git@github.com:grammar-grove/tree-sitter-ron.git
