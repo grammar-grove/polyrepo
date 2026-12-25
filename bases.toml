@@ -109,8 +109,8 @@ into = "src/html/tag.h"
 
 [[base]]
 repo = "tree-sitter-commonlisp"
-source = "https://github.com/theHamsta/tree-sitter-clojure"
-rev = "95c7959c461406381b42113dcf4591008c663d21"
+source = "tree-sitter-clojure"
+rev = "08f810a1dbdaf2f263d28682ddfd12e90a3d8b27"
 path = "grammar.js"
 into = "grammar/clojure.js"
 
