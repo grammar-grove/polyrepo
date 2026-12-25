@@ -5,70 +5,70 @@
 [[base]]
 repo = "tree-sitter-nqc"
 source = "tree-sitter-c"
-rev = "4c83205f89a80ac16779267fdf19ab51a6b23d45"
+rev = "03ad72b13d531ac7c9c9bea9ef2afc99d571608e"
 path = "grammar.js"
 into = "grammar/c.js"
 
 [[base]]
 repo = "tree-sitter-snakemake"
-source = "https://github.com/tree-sitter/tree-sitter-python"
-rev = "293fdc02038ee2bf0e2e206711b69c90ac0d413f"
+source = "tree-sitter-python"
+rev = "371d023ddf4eb4caf0879807364e2f5ebe206209"
 path = "grammar.js"
 into = "grammar/python.js"
 
 [[base]]
 repo = "tree-sitter-vue"
 source = "tree-sitter-html"
-rev = "7ebb7bafaf672ef6227c2eaf626cd4f7376d3428"
+rev = "3ec486401e0991a83e4067c69b1fab5d72e661a9"
 path = "grammar.js"
 into = "grammar/html.js"
 
 [[base]]
 repo = "tree-sitter-vue"
 source = "tree-sitter-html"
-rev = "7ebb7bafaf672ef6227c2eaf626cd4f7376d3428"
+rev = "3ec486401e0991a83e4067c69b1fab5d72e661a9"
 path = "src/scanner.c"
 into = "src/html/scanner.c"
 
 [[base]]
 repo = "tree-sitter-vue"
 source = "tree-sitter-html"
-rev = "7ebb7bafaf672ef6227c2eaf626cd4f7376d3428"
+rev = "3ec486401e0991a83e4067c69b1fab5d72e661a9"
 path = "src/tag.h"
 into = "src/html/tag.h"
 
 [[base]]
 repo = "tree-sitter-objc"
 source = "tree-sitter-c"
-rev = "4c83205f89a80ac16779267fdf19ab51a6b23d45"
+rev = "03ad72b13d531ac7c9c9bea9ef2afc99d571608e"
 path = "grammar.js"
 into = "grammar/c.js"
 
 [[base]]
 repo = "tree-sitter-svelte"
 source = "tree-sitter-html"
-rev = "7ebb7bafaf672ef6227c2eaf626cd4f7376d3428"
+rev = "3ec486401e0991a83e4067c69b1fab5d72e661a9"
 path = "grammar.js"
 into = "grammar/html.js"
 
 [[base]]
 repo = "tree-sitter-svelte"
 source = "tree-sitter-html"
-rev = "7ebb7bafaf672ef6227c2eaf626cd4f7376d3428"
+rev = "3ec486401e0991a83e4067c69b1fab5d72e661a9"
 path = "src/scanner.c"
 into = "src/html/scanner.c"
 
 [[base]]
 repo = "tree-sitter-svelte"
 source = "tree-sitter-html"
-rev = "7ebb7bafaf672ef6227c2eaf626cd4f7376d3428"
+rev = "3ec486401e0991a83e4067c69b1fab5d72e661a9"
 path = "src/tag.h"
 into = "src/html/tag.h"
 
 [[base]]
 repo = "tree-sitter-hlsl"
 source = "tree-sitter-c"
-rev = "4c83205f89a80ac16779267fdf19ab51a6b23d45"
+rev = "03ad72b13d531ac7c9c9bea9ef2afc99d571608e"
 path = "grammar.js"
 into = "grammar/c.js"
 
@@ -82,48 +82,48 @@ into = "grammar/cpp.js"
 [[base]]
 repo = "tree-sitter-glsl"
 source = "tree-sitter-c"
-rev = "4c83205f89a80ac16779267fdf19ab51a6b23d45"
+rev = "03ad72b13d531ac7c9c9bea9ef2afc99d571608e"
 path = "grammar.js"
 into = "grammar/c.js"
 
 [[base]]
 repo = "tree-sitter-astro"
 source = "tree-sitter-html"
-rev = "7ebb7bafaf672ef6227c2eaf626cd4f7376d3428"
+rev = "3ec486401e0991a83e4067c69b1fab5d72e661a9"
 path = "grammar.js"
 into = "grammar/html.js"
 
 [[base]]
 repo = "tree-sitter-astro"
 source = "tree-sitter-html"
-rev = "7ebb7bafaf672ef6227c2eaf626cd4f7376d3428"
+rev = "3ec486401e0991a83e4067c69b1fab5d72e661a9"
 path = "src/scanner.c"
 into = "src/html/scanner.c"
 
 [[base]]
 repo = "tree-sitter-astro"
 source = "tree-sitter-html"
-rev = "7ebb7bafaf672ef6227c2eaf626cd4f7376d3428"
+rev = "3ec486401e0991a83e4067c69b1fab5d72e661a9"
 path = "src/tag.h"
 into = "src/html/tag.h"
 
 [[base]]
 repo = "tree-sitter-commonlisp"
 source = "tree-sitter-clojure"
-rev = "08f810a1dbdaf2f263d28682ddfd12e90a3d8b27"
+rev = "e05be31cb7e649472cc4c8fc220d09f76c2749d2"
 path = "grammar.js"
 into = "grammar/clojure.js"
 
 [[base]]
 repo = "tree-sitter-typescript"
 source = "tree-sitter-javascript"
-rev = "28351cd36048b3d21fdd3312e2b807a08e4ee840"
+rev = "d99027c626632e13f45746b8b8847280db1ef62a"
 path = "grammar.js"
 into = "grammar/javascript.js"
 
 [[base]]
 repo = "tree-sitter-angular"
 source = "tree-sitter-html"
-rev = "7ebb7bafaf672ef6227c2eaf626cd4f7376d3428"
+rev = "3ec486401e0991a83e4067c69b1fab5d72e661a9"
 path = "grammar.js"
 into = "grammar/html.js"
