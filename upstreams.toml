@@ -741,3 +741,19 @@ branch = "master"
 forked_at = "75b3874edb2dc714fb1fd77a32013d0f8699989f"
 synced = "75b3874edb2dc714fb1fd77a32013d0f8699989f"
 merged_prs = [361, 358, 385, 365, 342, 374]
+
+[tree-sitter-hare]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-hare"
+branch = "master"
+fresh = true
+forked_at = "eed7ddf6a66b596906aa8ca3d40521b8278adc6f"
+synced = "eed7ddf6a66b596906aa8ca3d40521b8278adc6f"
+merged_prs = [10]
+
+[tree-sitter-odin]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-odin"
+branch = "master"
+fresh = true
+forked_at = "d2ca8efb4487e156a60d5bd6db2598b872629403"
+synced = "d2ca8efb4487e156a60d5bd6db2598b872629403"
+merged_prs = [50, 48, 43, 39, 38, 37, 34, 33, 28, 27]

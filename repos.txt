@@ -34,6 +34,7 @@ tree-sitter-gn git@github.com:grammar-grove/tree-sitter-gn.git
 tree-sitter-gotmpl git@github.com:grammar-grove/tree-sitter-gotmpl.git
 tree-sitter-graphql git@github.com:grammar-grove/tree-sitter-graphql.git
 tree-sitter-hack git@github.com:grammar-grove/tree-sitter-hack.git
+tree-sitter-hare git@github.com:grammar-grove/tree-sitter-hare.git
 tree-sitter-haskell-persistent git@github.com:grammar-grove/tree-sitter-haskell-persistent.git
 tree-sitter-hjson git@github.com:grammar-grove/tree-sitter-hjson.git
 tree-sitter-hlsl git@github.com:grammar-grove/tree-sitter-hlsl.git
@@ -65,6 +66,7 @@ tree-sitter-nim git@github.com:grammar-grove/tree-sitter-nim.git
 tree-sitter-norg git@github.com:grammar-grove/tree-sitter-norg.git
 tree-sitter-nqc git@github.com:grammar-grove/tree-sitter-nqc.git
 tree-sitter-objc git@github.com:grammar-grove/tree-sitter-objc.git
+tree-sitter-odin git@github.com:grammar-grove/tree-sitter-odin.git
 tree-sitter-openscad git@github.com:grammar-grove/tree-sitter-openscad.git
 tree-sitter-org git@github.com:grammar-grove/tree-sitter-org.git
 tree-sitter-perl git@github.com:grammar-grove/tree-sitter-perl.git
