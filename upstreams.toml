@@ -905,3 +905,17 @@ branch = "main"
 forked_at = "a10318892603d9a0b925df7cc7771a840304b997"
 synced = "a10318892603d9a0b925df7cc7771a840304b997"
 merged_prs = [8, 10]
+
+[tree-sitter-d]
+upstream = "https://github.com/gdamore/tree-sitter-d"
+branch = "main"
+forked_at = "64f27931b4e6fdd75af1102c79bacbca68a8dacc"
+synced = "64f27931b4e6fdd75af1102c79bacbca68a8dacc"
+merged_prs = [74]
+
+[tree-sitter-gren]
+upstream = "https://github.com/gren-lang/tree-sitter-gren"
+branch = "main"
+fresh = true
+forked_at = "cecd8ce9b18f1803d37682f33b6224978fd04d31"
+synced = "cecd8ce9b18f1803d37682f33b6224978fd04d31"

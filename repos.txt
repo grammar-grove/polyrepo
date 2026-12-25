@@ -24,6 +24,7 @@ tree-sitter-corn git@github.com:grammar-grove/tree-sitter-corn.git
 tree-sitter-crystal git@github.com:grammar-grove/tree-sitter-crystal.git
 tree-sitter-css git@github.com:grammar-grove/tree-sitter-css.git
 tree-sitter-cython git@github.com:grammar-grove/tree-sitter-cython.git
+tree-sitter-d git@github.com:grammar-grove/tree-sitter-d.git
 tree-sitter-dart git@github.com:grammar-grove/tree-sitter-dart.git
 tree-sitter-djot git@github.com:grammar-grove/tree-sitter-djot.git
 tree-sitter-dockerfile git@github.com:grammar-grove/tree-sitter-dockerfile.git
@@ -40,6 +41,7 @@ tree-sitter-gomod git@github.com:grammar-grove/tree-sitter-gomod.git
 tree-sitter-gosum git@github.com:grammar-grove/tree-sitter-gosum.git
 tree-sitter-gotmpl git@github.com:grammar-grove/tree-sitter-gotmpl.git
 tree-sitter-graphql git@github.com:grammar-grove/tree-sitter-graphql.git
+tree-sitter-gren git@github.com:grammar-grove/tree-sitter-gren.git
 tree-sitter-hack git@github.com:grammar-grove/tree-sitter-hack.git
 tree-sitter-hare git@github.com:grammar-grove/tree-sitter-hare.git
 tree-sitter-haskell-persistent git@github.com:grammar-grove/tree-sitter-haskell-persistent.git
