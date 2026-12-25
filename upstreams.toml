@@ -712,7 +712,7 @@ upstream = "https://github.com/tree-sitter/tree-sitter-javascript"
 branch = "master"
 forked_at = "58404d8cf191d69f2674a8fd507bd5776f46cb11"
 synced = "58404d8cf191d69f2674a8fd507bd5776f46cb11"
-merged_prs = [378]
+merged_prs = [378, 388]
 
 [tree-sitter-jq]
 upstream = "https://github.com/flurie/tree-sitter-jq"
@@ -741,7 +741,7 @@ upstream = "https://github.com/tree-sitter/tree-sitter-typescript"
 branch = "master"
 forked_at = "75b3874edb2dc714fb1fd77a32013d0f8699989f"
 synced = "75b3874edb2dc714fb1fd77a32013d0f8699989f"
-merged_prs = [361, 358, 385, 365, 342, 374]
+merged_prs = [361, 358, 385, 365, 342, 374, 371, 381, 382, 383, 384]
 
 [tree-sitter-hare]
 upstream = "https://github.com/tree-sitter-grammars/tree-sitter-hare"
@@ -764,7 +764,7 @@ upstream = "https://codeberg.org/grammar-orchard/tree-sitter-java-orchard"
 branch = "main"
 forked_at = "39ec7dd5b650b4722eec59c9486de0b5af73aae8"
 synced = "39ec7dd5b650b4722eec59c9486de0b5af73aae8"
-merged_prs = [53, 55, 56, 65]
+merged_prs = [53, 55, 56, 65, 57, 58]
 
 [tree-sitter-css]
 upstream = "https://codeberg.org/grammar-orchard/tree-sitter-css-orchard"
@@ -773,6 +773,7 @@ fresh = true
 forked_at = "23892bd79221e47514947767cf14a401912a15e1"
 synced = "23892bd79221e47514947767cf14a401912a15e1"
 merged_prs = [1]
+# Also applied by hand from tree-sitter/tree-sitter-css: 105 and 107.
 
 [tree-sitter-dart]
 upstream = "https://github.com/UserNobody14/tree-sitter-dart"
