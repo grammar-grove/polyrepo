@@ -127,3 +127,10 @@ source = "tree-sitter-html"
 rev = "3ec486401e0991a83e4067c69b1fab5d72e661a9"
 path = "grammar.js"
 into = "grammar/html.js"
+
+[[base]]
+repo = "tree-sitter-cython"
+source = "tree-sitter-python"
+rev = "371d023ddf4eb4caf0879807364e2f5ebe206209"
+path = "grammar.js"
+into = "grammar/python.js"

@@ -891,3 +891,17 @@ branch = "master"
 forked_at = "ab9f2ad96db56619d05a6474a52e3dbdd705a637"
 synced = "ab9f2ad96db56619d05a6474a52e3dbdd705a637"
 merged_prs = [7, 8]
+
+[tree-sitter-cython]
+upstream = "https://github.com/b0o/tree-sitter-cython"
+branch = "master"
+forked_at = "756a20c4d601b715f7b321eaad144f4cb14031bf"
+synced = "756a20c4d601b715f7b321eaad144f4cb14031bf"
+merged_prs = [19]
+
+[tree-sitter-htmldjango]
+upstream = "https://github.com/interdependence/tree-sitter-htmldjango"
+branch = "main"
+forked_at = "a10318892603d9a0b925df7cc7771a840304b997"
+synced = "a10318892603d9a0b925df7cc7771a840304b997"
+merged_prs = [8, 10]
