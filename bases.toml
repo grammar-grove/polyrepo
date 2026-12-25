@@ -12,7 +12,7 @@ into = "grammar/c.js"
 [[base]]
 repo = "tree-sitter-snakemake"
 source = "tree-sitter-python"
-rev = "371d023ddf4eb4caf0879807364e2f5ebe206209"
+rev = "09a09388be98d0e149bdfd068652d9deafc19635"
 path = "grammar.js"
 into = "grammar/python.js"
 
@@ -131,6 +131,6 @@ into = "grammar/html.js"
 [[base]]
 repo = "tree-sitter-cython"
 source = "tree-sitter-python"
-rev = "371d023ddf4eb4caf0879807364e2f5ebe206209"
+rev = "09a09388be98d0e149bdfd068652d9deafc19635"
 path = "grammar.js"
 into = "grammar/python.js"
