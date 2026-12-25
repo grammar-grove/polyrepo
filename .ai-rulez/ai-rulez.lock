@@ -4,7 +4,7 @@
 version = 1
 ai_rulez_version = '5.20.0'
 scope = 'all'
-tree = 'sha256:b7fe8e6afff6c84ab4cafe218b92baf1c6227b92d8ce2630a0e5cdfed260fc50'
+tree = 'sha256:e88dde2042e03270191e73df66697e59d19cfcfd998249ea0ba6c6a90934284e'
 
 [[include]]
 name = 'xberg-core'
@@ -20,7 +20,7 @@ digest = 'sha256:c35eaccc457393dbc2dd178251287fe974e0559655caa09bc831f33c01542c8
 name = 'add-grammar'
 source = '.ai-rulez/skills/add-grammar/SKILL.md'
 commit = ''
-digest = 'sha256:e0a315a2a7c920e5be1804e49a74cbfcb319b4b1c34cb9723d09ccbd1837b56a'
+digest = 'sha256:14ecd94387a9c6928e19c0c6f700da44f5c3e89c7e34609947e52b16ab09eebb'
 
 [[served]]
 name = 'adr-authoring'
@@ -164,7 +164,7 @@ digest = 'sha256:a2f98c572a9aa09e0f830b925b9b1ae033429522ca2d4deda1a982e5f638608
 kind = 'rule'
 id = 'grammar-maintenance'
 path = 'rules/grammar-maintenance.md'
-digest = 'sha256:221e7fa72bea43a6acfff9f98b1658c8c42c449524d18643fb735c3f29dfff70'
+digest = 'sha256:1ef9149ae84e582902f91025d78c80d39e86d02d1c9828d7cb833bb8978b45a1'
 
 [[item]]
 kind = 'rule'
@@ -176,7 +176,7 @@ digest = 'sha256:0eed6ab904b119406b7ac9898b1ab22641b494e4e6b56a6200b5a6d30465134
 kind = 'skill'
 id = 'add-grammar'
 path = 'skills/add-grammar'
-digest = 'sha256:9a0efda44d62bc9c29bb846e8760d45ef9499295fb49e0fc1a2b51bfc2b2b73e'
+digest = 'sha256:f95685c54c1fcc11385f18d6674bd617052347bcb0d718b14f8de93a71a69a7b'
 
 [[item]]
 kind = 'skill'

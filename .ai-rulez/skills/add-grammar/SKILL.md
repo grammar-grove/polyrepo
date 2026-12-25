@@ -39,8 +39,8 @@ what.
 5. Remove everything that is not the grammar, including the whole previous `.github/`. Keep `package.json` only if
    `grammar.js` needs it (ES modules), and a script only if CI or a consumer runs it.
 6. After step 9 has registered it, run `mise run grammars:sync tree-sitter-<language>` in the polyrepo. Adapt
-   `README.md` from `tree-sitter-c`, write `LICENSE` as above and set `metadata.version` higher than upstream's version
-   and every existing tag.
+   `README.md` from `tree-sitter-c`, write `LICENSE` as above and set `metadata.version` to `0.1.0`, whatever
+   upstream used.
 7. `mise run format`, `mise run lint`, `mise run test`, commit, `mise run verify`.
 8. Issues on, wiki and projects off, labels `bug`, `grammar-request`, `upstream-sync` only.
 9. Register in the polyrepo: `repos.txt`, `upstreams.toml`, the `poly.toml` discovery excludes, the README table, and

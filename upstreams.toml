@@ -217,6 +217,7 @@ synced = "f2b378a9af0b7e1192cff67a5fb45508c927205d"
 [tree-sitter-proverif]
 upstream = "https://codeberg.org/maribu/tree-sitter-proverif"
 branch = "main"
+fresh = true
 forked_at = "7741807092c4009c1fe4c3648da60ca72b1b80f1"
 synced = "7741807092c4009c1fe4c3648da60ca72b1b80f1"
 
