@@ -7,6 +7,7 @@ tree-sitter-actionscript git@github.com:grammar-grove/tree-sitter-actionscript.g
 tree-sitter-agda git@github.com:grammar-grove/tree-sitter-agda.git
 tree-sitter-aiken git@github.com:grammar-grove/tree-sitter-aiken.git
 tree-sitter-alloy git@github.com:grammar-grove/tree-sitter-alloy.git
+tree-sitter-angular git@github.com:grammar-grove/tree-sitter-angular.git
 tree-sitter-asciidoc git@github.com:grammar-grove/tree-sitter-asciidoc.git
 tree-sitter-asm git@github.com:grammar-grove/tree-sitter-asm.git
 tree-sitter-astro git@github.com:grammar-grove/tree-sitter-astro.git
@@ -64,6 +65,7 @@ tree-sitter-lua git@github.com:grammar-grove/tree-sitter-lua.git
 tree-sitter-luadoc git@github.com:grammar-grove/tree-sitter-luadoc.git
 tree-sitter-luap git@github.com:grammar-grove/tree-sitter-luap.git
 tree-sitter-luau git@github.com:grammar-grove/tree-sitter-luau.git
+tree-sitter-m68k git@github.com:grammar-grove/tree-sitter-m68k.git
 tree-sitter-mail git@github.com:grammar-grove/tree-sitter-mail.git
 tree-sitter-make git@github.com:grammar-grove/tree-sitter-make.git
 tree-sitter-mermaid git@github.com:grammar-grove/tree-sitter-mermaid.git

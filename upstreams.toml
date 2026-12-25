@@ -876,3 +876,17 @@ branch = "master"
 forked_at = "a60f1070b824cb8bb8409b4b6d7da0d07997c30e"
 synced = "a60f1070b824cb8bb8409b4b6d7da0d07997c30e"
 merged_prs = [124]
+
+[tree-sitter-angular]
+upstream = "https://github.com/dlvandenberg/tree-sitter-angular"
+branch = "main"
+forked_at = "38a8014ed5452cd6b7cf1399c00177a1f5374256"
+synced = "38a8014ed5452cd6b7cf1399c00177a1f5374256"
+merged_prs = [108, 98]
+
+[tree-sitter-m68k]
+upstream = "https://github.com/grahambates/tree-sitter-m68k"
+branch = "master"
+forked_at = "ab9f2ad96db56619d05a6474a52e3dbdd705a637"
+synced = "ab9f2ad96db56619d05a6474a52e3dbdd705a637"
+merged_prs = [7, 8]
