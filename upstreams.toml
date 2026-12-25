@@ -758,3 +758,57 @@ fresh = true
 forked_at = "d2ca8efb4487e156a60d5bd6db2598b872629403"
 synced = "d2ca8efb4487e156a60d5bd6db2598b872629403"
 merged_prs = [50, 48, 43, 39, 38, 37, 34, 33, 28, 27]
+
+[tree-sitter-java]
+upstream = "https://codeberg.org/grammar-orchard/tree-sitter-java-orchard"
+branch = "main"
+forked_at = "39ec7dd5b650b4722eec59c9486de0b5af73aae8"
+synced = "39ec7dd5b650b4722eec59c9486de0b5af73aae8"
+merged_prs = [53, 55, 56, 65]
+
+[tree-sitter-css]
+upstream = "https://codeberg.org/grammar-orchard/tree-sitter-css-orchard"
+branch = "main"
+fresh = true
+forked_at = "23892bd79221e47514947767cf14a401912a15e1"
+synced = "23892bd79221e47514947767cf14a401912a15e1"
+merged_prs = [1]
+
+[tree-sitter-dart]
+upstream = "https://github.com/UserNobody14/tree-sitter-dart"
+branch = "master"
+forked_at = "0038280b774b65c1b89ba7fec50624d8baed9fe1"
+synced = "0038280b774b65c1b89ba7fec50624d8baed9fe1"
+merged_prs = [99, 101, 105, 109, 110]
+
+[tree-sitter-clojure]
+upstream = "https://github.com/clj-commons/tree-sitter-clojure"
+branch = "master"
+forked_at = "56a4c9de7940d18bad086cce0815544e0ac2b7f6"
+synced = "56a4c9de7940d18bad086cce0815544e0ac2b7f6"
+
+[tree-sitter-json5]
+upstream = "https://codeberg.org/grammar-orchard/tree-sitter-json5-orchard"
+branch = "main"
+forked_at = "b4184ac526370cd5c197258c1f61d78d0f751bcb"
+synced = "b4184ac526370cd5c197258c1f61d78d0f751bcb"
+
+[tree-sitter-gomod]
+upstream = "https://codeberg.org/grammar-orchard/tree-sitter-gomod-orchard"
+branch = "main"
+forked_at = "2514427954ce905b674cb56bf3888a5a8d66daf7"
+synced = "2514427954ce905b674cb56bf3888a5a8d66daf7"
+merged_prs = [29, 26]
+
+[tree-sitter-gosum]
+upstream = "https://codeberg.org/grammar-orchard/tree-sitter-gosum-orchard"
+branch = "main"
+forked_at = "6e02f6383930cfd2833cf7637ad772f794131b60"
+synced = "6e02f6383930cfd2833cf7637ad772f794131b60"
+
+[tree-sitter-po]
+upstream = "https://codeberg.org/grammar-orchard/tree-sitter-po-orchard"
+branch = "main"
+forked_at = "deb14f05e75b2e11a6c07879c678df84e73a5511"
+synced = "deb14f05e75b2e11a6c07879c678df84e73a5511"
+merged_prs = [4]

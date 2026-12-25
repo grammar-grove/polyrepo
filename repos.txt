@@ -16,10 +16,13 @@ tree-sitter-beancount git@github.com:grammar-grove/tree-sitter-beancount.git
 tree-sitter-bicep git@github.com:grammar-grove/tree-sitter-bicep.git
 tree-sitter-blade git@github.com:grammar-grove/tree-sitter-blade.git
 tree-sitter-c git@github.com:grammar-grove/tree-sitter-c.git
+tree-sitter-clojure git@github.com:grammar-grove/tree-sitter-clojure.git
 tree-sitter-commonlisp git@github.com:grammar-grove/tree-sitter-commonlisp.git
 tree-sitter-cooklang git@github.com:grammar-grove/tree-sitter-cooklang.git
 tree-sitter-corn git@github.com:grammar-grove/tree-sitter-corn.git
 tree-sitter-crystal git@github.com:grammar-grove/tree-sitter-crystal.git
+tree-sitter-css git@github.com:grammar-grove/tree-sitter-css.git
+tree-sitter-dart git@github.com:grammar-grove/tree-sitter-dart.git
 tree-sitter-djot git@github.com:grammar-grove/tree-sitter-djot.git
 tree-sitter-dockerfile git@github.com:grammar-grove/tree-sitter-dockerfile.git
 tree-sitter-ebnf git@github.com:grammar-grove/tree-sitter-ebnf.git
@@ -31,6 +34,8 @@ tree-sitter-gitcommit git@github.com:grammar-grove/tree-sitter-gitcommit.git
 tree-sitter-gitignore git@github.com:grammar-grove/tree-sitter-gitignore.git
 tree-sitter-glsl git@github.com:grammar-grove/tree-sitter-glsl.git
 tree-sitter-gn git@github.com:grammar-grove/tree-sitter-gn.git
+tree-sitter-gomod git@github.com:grammar-grove/tree-sitter-gomod.git
+tree-sitter-gosum git@github.com:grammar-grove/tree-sitter-gosum.git
 tree-sitter-gotmpl git@github.com:grammar-grove/tree-sitter-gotmpl.git
 tree-sitter-graphql git@github.com:grammar-grove/tree-sitter-graphql.git
 tree-sitter-hack git@github.com:grammar-grove/tree-sitter-hack.git
@@ -41,10 +46,12 @@ tree-sitter-hlsl git@github.com:grammar-grove/tree-sitter-hlsl.git
 tree-sitter-hoon git@github.com:grammar-grove/tree-sitter-hoon.git
 tree-sitter-html git@github.com:grammar-grove/tree-sitter-html.git
 tree-sitter-http git@github.com:grammar-grove/tree-sitter-http.git
+tree-sitter-java git@github.com:grammar-grove/tree-sitter-java.git
 tree-sitter-javascript git@github.com:grammar-grove/tree-sitter-javascript.git
 tree-sitter-jinja2 git@github.com:grammar-grove/tree-sitter-jinja2.git
 tree-sitter-jq git@github.com:grammar-grove/tree-sitter-jq.git
 tree-sitter-jsdoc git@github.com:grammar-grove/tree-sitter-jsdoc.git
+tree-sitter-json5 git@github.com:grammar-grove/tree-sitter-json5.git
 tree-sitter-jsonnet git@github.com:grammar-grove/tree-sitter-jsonnet.git
 tree-sitter-just git@github.com:grammar-grove/tree-sitter-just.git
 tree-sitter-kconfig git@github.com:grammar-grove/tree-sitter-kconfig.git
@@ -72,6 +79,7 @@ tree-sitter-org git@github.com:grammar-grove/tree-sitter-org.git
 tree-sitter-perl git@github.com:grammar-grove/tree-sitter-perl.git
 tree-sitter-pest git@github.com:grammar-grove/tree-sitter-pest.git
 tree-sitter-plantuml git@github.com:grammar-grove/tree-sitter-plantuml.git
+tree-sitter-po git@github.com:grammar-grove/tree-sitter-po.git
 tree-sitter-postscript git@github.com:grammar-grove/tree-sitter-postscript.git
 tree-sitter-promela git@github.com:grammar-grove/tree-sitter-promela.git
 tree-sitter-properties git@github.com:grammar-grove/tree-sitter-properties.git
