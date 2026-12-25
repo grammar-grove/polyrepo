@@ -876,7 +876,7 @@ upstream = "https://github.com/stsewd/tree-sitter-rst"
 branch = "master"
 forked_at = "a60f1070b824cb8bb8409b4b6d7da0d07997c30e"
 synced = "a60f1070b824cb8bb8409b4b6d7da0d07997c30e"
-merged_prs = [124]
+merged_prs = [67, 72, 73, 123, 124]
 
 [tree-sitter-angular]
 upstream = "https://github.com/dlvandenberg/tree-sitter-angular"
