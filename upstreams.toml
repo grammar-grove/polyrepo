@@ -650,3 +650,35 @@ branch = "main"
 forked_at = "c0c4f0ed7b87846cb1be19df5d638ca227a9fe41"
 synced = "c0c4f0ed7b87846cb1be19df5d638ca227a9fe41"
 merged_prs = [152]
+
+[tree-sitter-corn]
+upstream = "https://github.com/corn-config/tree-sitter-corn"
+branch = "master"
+forked_at = "464654742cbfd3a3de560aba120998f1d5dfa844"
+synced = "464654742cbfd3a3de560aba120998f1d5dfa844"
+
+[tree-sitter-cooklang]
+upstream = "https://github.com/addcninblue/tree-sitter-cooklang"
+branch = "master"
+forked_at = "4ebe237c1cf64cf3826fc249e9ec0988fe07e58e"
+synced = "4ebe237c1cf64cf3826fc249e9ec0988fe07e58e"
+merged_prs = [4]
+
+[tree-sitter-move]
+upstream = "https://github.com/MystenLabs/sui"
+branch = "main"
+directory = "external-crates/move/tooling/tree-sitter"
+forked_at = "f84bb22027cecbb9c41a41c034efb0743b07fc70"
+synced = "f84bb22027cecbb9c41a41c034efb0743b07fc70"
+
+[tree-sitter-move-aptos]
+upstream = "https://github.com/aptos-labs/tree-sitter-move-on-aptos"
+branch = "main"
+forked_at = "f584355461b45faff1b77be0ea0752dd3a30b95b"
+synced = "f584355461b45faff1b77be0ea0752dd3a30b95b"
+
+[tree-sitter-vb-dotnet]
+upstream = "https://github.com/repowise-dev/tree-sitter-vb-dotnet"
+branch = "main"
+forked_at = "4e002ba8c6438842e18fa067b6d592885c13e8f9"
+synced = "4e002ba8c6438842e18fa067b6d592885c13e8f9"

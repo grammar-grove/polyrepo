@@ -15,6 +15,8 @@ tree-sitter-beancount git@github.com:grammar-grove/tree-sitter-beancount.git
 tree-sitter-bicep git@github.com:grammar-grove/tree-sitter-bicep.git
 tree-sitter-blade git@github.com:grammar-grove/tree-sitter-blade.git
 tree-sitter-c git@github.com:grammar-grove/tree-sitter-c.git
+tree-sitter-cooklang git@github.com:grammar-grove/tree-sitter-cooklang.git
+tree-sitter-corn git@github.com:grammar-grove/tree-sitter-corn.git
 tree-sitter-crystal git@github.com:grammar-grove/tree-sitter-crystal.git
 tree-sitter-djot git@github.com:grammar-grove/tree-sitter-djot.git
 tree-sitter-dockerfile git@github.com:grammar-grove/tree-sitter-dockerfile.git
@@ -50,6 +52,8 @@ tree-sitter-make git@github.com:grammar-grove/tree-sitter-make.git
 tree-sitter-mermaid git@github.com:grammar-grove/tree-sitter-mermaid.git
 tree-sitter-mojo git@github.com:grammar-grove/tree-sitter-mojo.git
 tree-sitter-motoko git@github.com:grammar-grove/tree-sitter-motoko.git
+tree-sitter-move git@github.com:grammar-grove/tree-sitter-move.git
+tree-sitter-move-aptos git@github.com:grammar-grove/tree-sitter-move-aptos.git
 tree-sitter-nasm git@github.com:grammar-grove/tree-sitter-nasm.git
 tree-sitter-nim git@github.com:grammar-grove/tree-sitter-nim.git
 tree-sitter-norg git@github.com:grammar-grove/tree-sitter-norg.git
@@ -87,6 +91,7 @@ tree-sitter-tsql git@github.com:grammar-grove/tree-sitter-tsql.git
 tree-sitter-typst git@github.com:grammar-grove/tree-sitter-typst.git
 tree-sitter-v git@github.com:grammar-grove/tree-sitter-v.git
 tree-sitter-vala git@github.com:grammar-grove/tree-sitter-vala.git
+tree-sitter-vb-dotnet git@github.com:grammar-grove/tree-sitter-vb-dotnet.git
 tree-sitter-verilog git@github.com:grammar-grove/tree-sitter-verilog.git
 tree-sitter-vhs git@github.com:grammar-grove/tree-sitter-vhs.git
 tree-sitter-vue git@github.com:grammar-grove/tree-sitter-vue.git
