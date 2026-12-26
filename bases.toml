@@ -3,6 +3,20 @@
 # `source` is a grammar-grove repository or a git URL; `rev` is a full commit SHA, raised only by hand. ~keep
 
 [[base]]
+repo = "tree-sitter-rstml"
+source = "tree-sitter-rust"
+rev = "b07aa4f3d12d55019da98d971d42e797dd502e8c"
+path = "grammar.js"
+into = "grammar/rust.js"
+
+[[base]]
+repo = "tree-sitter-rstml"
+source = "tree-sitter-rust"
+rev = "b07aa4f3d12d55019da98d971d42e797dd502e8c"
+path = "src/scanner.c"
+into = "src/rust/scanner.c"
+
+[[base]]
 repo = "tree-sitter-nqc"
 source = "tree-sitter-c"
 rev = "03ad72b13d531ac7c9c9bea9ef2afc99d571608e"
@@ -74,9 +88,9 @@ into = "grammar/c.js"
 
 [[base]]
 repo = "tree-sitter-hlsl"
-source = "https://github.com/tree-sitter/tree-sitter-cpp"
-rev = "70095df84e82f9d022ed884aaf6d002dca0cc11d"
-path = "grammar.js"
+source = "tree-sitter-cpp"
+rev = "62eb57c94aecfd08b5709a7197b9dc2eb91a6ac3"
+path = "grammar/cpp.js"
 into = "grammar/cpp.js"
 
 [[base]]
@@ -134,3 +148,73 @@ source = "tree-sitter-python"
 rev = "09a09388be98d0e149bdfd068652d9deafc19635"
 path = "grammar.js"
 into = "grammar/python.js"
+
+[[base]]
+repo = "tree-sitter-wgsl-bevy"
+source = "tree-sitter-wgsl"
+rev = "b0d79a07d479fd39e8e3eaffc5a217af0e0594be"
+path = "grammar.js"
+into = "grammar/wgsl.js"
+
+[[base]]
+repo = "tree-sitter-wgsl-bevy"
+source = "tree-sitter-wgsl"
+rev = "b0d79a07d479fd39e8e3eaffc5a217af0e0594be"
+path = "src/scanner.c"
+into = "src/wgsl/scanner.c"
+
+[[base]]
+repo = "tree-sitter-cpp"
+source = "tree-sitter-c"
+rev = "5158eb0df7685415aba1eee4e36c1400d5b6b3c3"
+path = "grammar.js"
+into = "grammar/c.js"
+
+[[base]]
+repo = "tree-sitter-slang"
+source = "tree-sitter-hlsl"
+rev = "7aa18e67873cb20fb7b6ef7077f4503c06dacc9e"
+path = "grammar.js"
+into = "grammar/hlsl.js"
+
+[[base]]
+repo = "tree-sitter-slang"
+source = "tree-sitter-cpp"
+rev = "62eb57c94aecfd08b5709a7197b9dc2eb91a6ac3"
+path = "grammar/cpp.js"
+into = "grammar/grammar/cpp.js"
+
+[[base]]
+repo = "tree-sitter-slang"
+source = "tree-sitter-c"
+rev = "5158eb0df7685415aba1eee4e36c1400d5b6b3c3"
+path = "grammar.js"
+into = "grammar/grammar/c.js"
+
+[[base]]
+repo = "tree-sitter-jsp"
+source = "tree-sitter-html"
+rev = "57f0ce2f27dc409a204762a929b3239ea42bf93d"
+path = "grammar.js"
+into = "grammar/html.js"
+
+[[base]]
+repo = "tree-sitter-jsp"
+source = "tree-sitter-html"
+rev = "57f0ce2f27dc409a204762a929b3239ea42bf93d"
+path = "src/scanner.c"
+into = "src/html/scanner.c"
+
+[[base]]
+repo = "tree-sitter-jsp"
+source = "tree-sitter-html"
+rev = "57f0ce2f27dc409a204762a929b3239ea42bf93d"
+path = "src/tag.h"
+into = "src/html/tag.h"
+
+[[base]]
+repo = "tree-sitter-hygen-template"
+source = "tree-sitter-embedded-template"
+rev = "ef4c1e6076e2c163702f39d275f72a5068874425"
+path = "grammar.js"
+into = "grammar/embedded_template.js"

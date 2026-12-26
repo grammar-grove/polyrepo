@@ -927,3 +927,375 @@ fresh = true
 forked_at = "5c10d02ee7baab9c3dc3b269707bf8376b332b12"
 synced = "5c10d02ee7baab9c3dc3b269707bf8376b332b12"
 merged_prs = [318]
+
+[tree-sitter-cpp]
+upstream = "https://github.com/tree-sitter/tree-sitter-cpp"
+branch = "master"
+fresh = true
+forked_at = "70095df84e82f9d022ed884aaf6d002dca0cc11d"
+synced = "70095df84e82f9d022ed884aaf6d002dca0cc11d"
+merged_prs = [375, 373, 382, 399, 398, 396, 395, 369, 360, 356, 354]
+
+[tree-sitter-json]
+upstream = "https://github.com/tree-sitter/tree-sitter-json"
+branch = "master"
+forked_at = "254c42a6476413b776221e03982ac8ae159eeb72"
+synced = "254c42a6476413b776221e03982ac8ae159eeb72"
+merged_prs = [66]
+
+[tree-sitter-ql-dbscheme]
+upstream = "https://github.com/tree-sitter/tree-sitter-ql-dbscheme"
+branch = "main"
+forked_at = "15baf01feb5f20bb3d668d27abc0a36e944b183f"
+synced = "15baf01feb5f20bb3d668d27abc0a36e944b183f"
+merged_prs = [7]
+
+[tree-sitter-capnp]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-capnp"
+branch = "master"
+forked_at = "7b0883c03e5edd34ef7bcf703194204299d7099f"
+synced = "7b0883c03e5edd34ef7bcf703194204299d7099f"
+
+[tree-sitter-chatito]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-chatito"
+branch = "master"
+forked_at = "c0ed82c665b732395073f635c74c300f09530a7f"
+synced = "c0ed82c665b732395073f635c74c300f09530a7f"
+
+[tree-sitter-cpon]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-cpon"
+branch = "master"
+fresh = true
+forked_at = "594289eadfec719198e560f9d7fd243c4db678d5"
+synced = "594289eadfec719198e560f9d7fd243c4db678d5"
+
+[tree-sitter-cst]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-cst"
+branch = "master"
+forked_at = "d58f8a6a4fb60789fab750e86b1976cffc1528e1"
+synced = "d58f8a6a4fb60789fab750e86b1976cffc1528e1"
+
+[tree-sitter-csv]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-csv"
+branch = "master"
+forked_at = "f6bf6e35eb0b95fbadea4bb39cb9709507fcb181"
+synced = "f6bf6e35eb0b95fbadea4bb39cb9709507fcb181"
+merged_prs = [14]
+
+[tree-sitter-firrtl]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-firrtl"
+branch = "master"
+forked_at = "8503d3a0fe0f9e427863cb0055699ff2d29ae5f5"
+synced = "8503d3a0fe0f9e427863cb0055699ff2d29ae5f5"
+
+[tree-sitter-gpg-config]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-gpg-config"
+branch = "master"
+fresh = true
+forked_at = "4024eb268c59204280f8ac71ef146b8ff5e737f6"
+synced = "4024eb268c59204280f8ac71ef146b8ff5e737f6"
+
+[tree-sitter-gstlaunch]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-gstlaunch"
+branch = "master"
+fresh = true
+forked_at = "549aef253fd38a53995cda1bf55c501174372bf7"
+synced = "549aef253fd38a53995cda1bf55c501174372bf7"
+
+[tree-sitter-pem]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-pem"
+branch = "master"
+forked_at = "e525b177a229b1154fd81bc0691f943028d9e685"
+synced = "e525b177a229b1154fd81bc0691f943028d9e685"
+
+[tree-sitter-poe-filter]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-poe-filter"
+branch = "master"
+forked_at = "205a7d576984feb38a9fc2d8cfe729617f9e0548"
+synced = "205a7d576984feb38a9fc2d8cfe729617f9e0548"
+
+[tree-sitter-pony]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-pony"
+branch = "master"
+fresh = true
+forked_at = "73ff874ae4c9e9b45462673cbc0a1e350e2522a7"
+synced = "73ff874ae4c9e9b45462673cbc0a1e350e2522a7"
+
+[tree-sitter-printf]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-printf"
+branch = "main"
+forked_at = "ec4e5674573d5554fccb87a887c97d4aec489da7"
+synced = "ec4e5674573d5554fccb87a887c97d4aec489da7"
+merged_prs = [5]
+
+[tree-sitter-pymanifest]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-pymanifest"
+branch = "master"
+forked_at = "debbdb83fe6356adc7261c41c69b45ba49c97294"
+synced = "debbdb83fe6356adc7261c41c69b45ba49c97294"
+
+[tree-sitter-readline]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-readline"
+branch = "master"
+forked_at = "6b744c527aebd12e46a5ecb3aebdb8d621a8e83e"
+synced = "6b744c527aebd12e46a5ecb3aebdb8d621a8e83e"
+
+[tree-sitter-slang]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-slang"
+branch = "master"
+fresh = true
+forked_at = "1dbcc4abc7b3cdd663eb03d93031167d6ed19f56"
+synced = "1dbcc4abc7b3cdd663eb03d93031167d6ed19f56"
+
+[tree-sitter-test]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-test"
+branch = "master"
+forked_at = "76b419f178da018c29d3004fcbf14f755649eb58"
+synced = "76b419f178da018c29d3004fcbf14f755649eb58"
+
+[tree-sitter-thrift]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-thrift"
+branch = "main"
+fresh = true
+forked_at = "68fd0d80943a828d9e6f49c58a74be1e9ca142cf"
+synced = "68fd0d80943a828d9e6f49c58a74be1e9ca142cf"
+
+[tree-sitter-udev]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-udev"
+branch = "master"
+fresh = true
+forked_at = "2fcb563a4d56a6b8e8c129252325fc6335e4acbf"
+synced = "2fcb563a4d56a6b8e8c129252325fc6335e4acbf"
+
+[tree-sitter-ungrammar]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-ungrammar"
+branch = "main"
+fresh = true
+forked_at = "debd26fed283d80456ebafa33a06957b0c52e451"
+synced = "debd26fed283d80456ebafa33a06957b0c52e451"
+
+[tree-sitter-uxntal]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-uxntal"
+branch = "master"
+fresh = true
+forked_at = "ad9b638b914095320de85d59c49ab271603af048"
+synced = "ad9b638b914095320de85d59c49ab271603af048"
+
+[tree-sitter-wgsl-bevy]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy"
+branch = "master"
+forked_at = "d9306a798ede627001a8e5752f775858c8edd7e4"
+synced = "d9306a798ede627001a8e5752f775858c8edd7e4"
+
+[tree-sitter-xcompose]
+upstream = "https://github.com/tree-sitter-grammars/tree-sitter-xcompose"
+branch = "master"
+fresh = true
+forked_at = "a51d6366f041dbefec4da39a7eb3168a9b1cbc0e"
+synced = "a51d6366f041dbefec4da39a7eb3168a9b1cbc0e"
+
+[tree-sitter-bazelrc]
+upstream = "https://github.com/zaucy/tree-sitter-bazelrc"
+branch = "main"
+fresh = true
+forked_at = "3cea80b67f53178518e2c5f5011b51a4f8f6c0a5"
+synced = "3cea80b67f53178518e2c5f5011b51a4f8f6c0a5"
+
+[tree-sitter-carp]
+upstream = "https://github.com/GrayJack/tree-sitter-carp"
+branch = "master"
+forked_at = "9a94e937187c3571595d3d2841a51fd12586bf89"
+synced = "9a94e937187c3571595d3d2841a51fd12586bf89"
+
+[tree-sitter-cds]
+upstream = "https://github.com/SAP-archive/tree-sitter-cds"
+branch = "main"
+fresh = true
+forked_at = "66bc383c134ae76d25abac7b952985e8d0a52b03"
+synced = "66bc383c134ae76d25abac7b952985e8d0a52b03"
+
+[tree-sitter-compact]
+upstream = "https://github.com/midnightntwrk/compact-tree-sitter"
+branch = "main"
+forked_at = "6693aff01384a8cf1d928d830f67978c441a2506"
+synced = "6693aff01384a8cf1d928d830f67978c441a2506"
+merged_prs = [34]
+
+[tree-sitter-context]
+upstream = "https://github.com/pmazaitis/tree-sitter-context"
+branch = "main"
+fresh = true
+forked_at = "7ee6e0024056ec759769de480890d7f22da926f9"
+synced = "7ee6e0024056ec759769de480890d7f22da926f9"
+
+[tree-sitter-dfraw]
+upstream = "https://github.com/JellyApple102/tree-sitter-dfraw"
+branch = "main"
+fresh = true
+forked_at = "97aaf65805f13408c51964a34bbc8ad960da65ac"
+synced = "97aaf65805f13408c51964a34bbc8ad960da65ac"
+
+[tree-sitter-eno]
+upstream = "https://github.com/eno-lang/tree-sitter-eno"
+branch = "main"
+forked_at = "c059967d243487c1c2f567bd56c1d40c9a92dbe4"
+synced = "c059967d243487c1c2f567bd56c1d40c9a92dbe4"
+
+[tree-sitter-epics-msi-template]
+upstream = "https://github.com/minijackson/tree-sitter-epics-msi-template"
+branch = "master"
+fresh = true
+forked_at = "a9558536ad7d1a46290b21b09e1eb7d9c3e3e320"
+synced = "a9558536ad7d1a46290b21b09e1eb7d9c3e3e320"
+
+[tree-sitter-streamdevice-proto]
+upstream = "https://github.com/minijackson/tree-sitter-streamdevice-proto"
+branch = "master"
+fresh = true
+forked_at = "997886c014a253aca44314d0a4749fa9a8d08ca3"
+synced = "997886c014a253aca44314d0a4749fa9a8d08ca3"
+
+[tree-sitter-esdl]
+upstream = "https://github.com/matoous/tree-sitter-esdl"
+branch = "main"
+forked_at = "49e21c031c2a1ed06c2ee85937ce73bc12a5801f"
+synced = "49e21c031c2a1ed06c2ee85937ce73bc12a5801f"
+
+[tree-sitter-fastbuild]
+upstream = "https://github.com/pinbraerts/tree-sitter-fastbuild"
+branch = "main"
+fresh = true
+forked_at = "45ed66266574f35511c7bd461bc777c07933cabf"
+synced = "45ed66266574f35511c7bd461bc777c07933cabf"
+
+[tree-sitter-hygen-template]
+upstream = "https://github.com/Hdoc1509/tree-sitter-hygen-template"
+branch = "master"
+fresh = true
+forked_at = "9581578ed87e63ffe1fb4be279169f3ff26b567c"
+synced = "9581578ed87e63ffe1fb4be279169f3ff26b567c"
+
+[tree-sitter-iex]
+upstream = "https://github.com/elixir-lang/tree-sitter-iex"
+branch = "main"
+forked_at = "39f20bb51f502e32058684e893c0c0b00bb2332c"
+synced = "39f20bb51f502e32058684e893c0c0b00bb2332c"
+
+[tree-sitter-jakt]
+upstream = "https://github.com/SerenityOS/tree-sitter-jakt"
+branch = "main"
+forked_at = "e67a5de093cab9eb79be721bf39bc9115193534a"
+synced = "e67a5de093cab9eb79be721bf39bc9115193534a"
+
+[tree-sitter-jelly]
+upstream = "https://github.com/OpenJelly/tree-sitter-jelly"
+branch = "main"
+fresh = true
+forked_at = "2ab3767f26c4b1233a31bf6ea9da58823331865d"
+synced = "2ab3767f26c4b1233a31bf6ea9da58823331865d"
+
+[tree-sitter-jsp]
+upstream = "https://github.com/merico-ai/tree-sitter-jsp"
+branch = "master"
+fresh = true
+forked_at = "e02ba40fefd64776b56e0d19d7771e6aadab3ec4"
+synced = "e02ba40fefd64776b56e0d19d7771e6aadab3ec4"
+
+[tree-sitter-man]
+upstream = "https://github.com/ribru17/tree-sitter-man"
+branch = "master"
+fresh = true
+forked_at = "e332ea95d5c921d1108a46d1b2b0f017079e1fd8"
+synced = "e332ea95d5c921d1108a46d1b2b0f017079e1fd8"
+merged_prs = [2]
+
+[tree-sitter-mdx]
+upstream = "https://github.com/srazzak/tree-sitter-mdx"
+branch = "main"
+fresh = true
+forked_at = "3aa29e8de1bf0213948a04fe953039b6ab73777b"
+synced = "3aa29e8de1bf0213948a04fe953039b6ab73777b"
+
+[tree-sitter-modelica]
+upstream = "https://github.com/mtiller/modelica-tree-sitter"
+branch = "master"
+fresh = true
+forked_at = "e9e731d8dcefdd0c050d8b9e11f1a502037f0e2b"
+synced = "e9e731d8dcefdd0c050d8b9e11f1a502037f0e2b"
+
+[tree-sitter-onescript]
+upstream = "https://github.com/1c-syntax/tree-sitter-onescript"
+branch = "master"
+forked_at = "ef5cd9083cbf7c3b6039abbc938af60542181e60"
+synced = "ef5cd9083cbf7c3b6039abbc938af60542181e60"
+
+[tree-sitter-pact]
+upstream = "https://github.com/salamaashoush/tree-sitter-pact"
+branch = "main"
+fresh = true
+forked_at = "88bf12f6d50dc64b89013e6e78cf99742bd0a138"
+synced = "88bf12f6d50dc64b89013e6e78cf99742bd0a138"
+
+[tree-sitter-perm]
+upstream = "https://github.com/theoriginalstove/tree-sitter-perm"
+branch = "main"
+forked_at = "15ee7b35e22f6ffae1b16f687acfb05eaa5eb60f"
+synced = "15ee7b35e22f6ffae1b16f687acfb05eaa5eb60f"
+
+[tree-sitter-qf]
+upstream = "https://github.com/OXY2DEV/tree-sitter-qf"
+branch = "main"
+forked_at = "6a9d1deb934749720aa3bc525f1506f7d2ae4d0a"
+synced = "6a9d1deb934749720aa3bc525f1506f7d2ae4d0a"
+
+[tree-sitter-quakec]
+upstream = "https://github.com/vkazanov/tree-sitter-quakec"
+branch = "main"
+fresh = true
+forked_at = "268be403609e944a45e5620c49cbbd6683b7f676"
+synced = "268be403609e944a45e5620c49cbbd6683b7f676"
+
+[tree-sitter-rstml]
+upstream = "https://github.com/rayliwell/tree-sitter-rstml"
+branch = "main"
+fresh = true
+forked_at = "2d4c2bc84a40d99a4e099ff7c6cf7f1bc5dc7806"
+synced = "2d4c2bc84a40d99a4e099ff7c6cf7f1bc5dc7806"
+
+[tree-sitter-rust-format-args]
+upstream = "https://github.com/nik-rev/tree-sitter-rust-format-args"
+branch = "main"
+forked_at = "3cf8431a4951656bcf24ae06689fbd094fce0187"
+synced = "3cf8431a4951656bcf24ae06689fbd094fce0187"
+
+[tree-sitter-sage]
+upstream = "https://github.com/havarddj/tree-sitter-sage"
+branch = "main"
+forked_at = "de002c5abf9e14bf92a643b4af9057d0ceb612a5"
+synced = "de002c5abf9e14bf92a643b4af9057d0ceb612a5"
+
+[tree-sitter-scilab]
+upstream = "https://github.com/nicolas-graves/tree-sitter-scilab"
+branch = "main"
+fresh = true
+forked_at = "0a3e26418cbf7f850b35426a4fd29ce0fa0c8f51"
+synced = "0a3e26418cbf7f850b35426a4fd29ce0fa0c8f51"
+
+[tree-sitter-seed7]
+upstream = "https://github.com/aliqyan-21/tree-sitter-seed7"
+branch = "main"
+fresh = true
+forked_at = "ba7c6a3c04187465aa922f00bbdc6f7176622d62"
+synced = "ba7c6a3c04187465aa922f00bbdc6f7176622d62"
+
+[tree-sitter-syzlang]
+upstream = "https://github.com/FlorentRevest/tree-sitter-syzlang"
+branch = "main"
+forked_at = "f8f66aaadedf510d8bb9faf185a14297a5111496"
+synced = "f8f66aaadedf510d8bb9faf185a14297a5111496"
+
+[tree-sitter-x12]
+upstream = "https://github.com/hugginsio/tree-sitter-x12"
+branch = "main"
+forked_at = "2804b6e3a91234e5e537c7cb12499f49c94186e1"
+synced = "2804b6e3a91234e5e537c7cb12499f49c94186e1"
