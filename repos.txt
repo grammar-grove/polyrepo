@@ -87,6 +87,7 @@ tree-sitter-openscad git@github.com:grammar-grove/tree-sitter-openscad.git
 tree-sitter-org git@github.com:grammar-grove/tree-sitter-org.git
 tree-sitter-perl git@github.com:grammar-grove/tree-sitter-perl.git
 tree-sitter-pest git@github.com:grammar-grove/tree-sitter-pest.git
+tree-sitter-php git@github.com:grammar-grove/tree-sitter-php.git
 tree-sitter-plantuml git@github.com:grammar-grove/tree-sitter-plantuml.git
 tree-sitter-po git@github.com:grammar-grove/tree-sitter-po.git
 tree-sitter-postscript git@github.com:grammar-grove/tree-sitter-postscript.git
