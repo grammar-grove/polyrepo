@@ -380,6 +380,7 @@ mise run setup    # setup:clone, setup:hooks, setup:subrepos, setup:ai-rulez
 | Task | Does |
 |------|------|
 | `setup` | Clone every repository, install hooks, generate AI configuration |
+| `grammars:add <upstream> [--apply]` | Fork and register a permissively licensed upstream grammar |
 | `grammars:sync [--check]` | Apply the shared files in [`templates/`](templates/) to every grammar, or report drift |
 | `grammars:upgrade <cli> <abi>` | Move every grammar to a tree-sitter CLI version and parser ABI |
 | `upstream:status` | List upstream commits each grammar has not merged |
