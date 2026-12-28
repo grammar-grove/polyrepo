@@ -22,7 +22,7 @@ Check `LICENSE` and every source file for its own terms, the scanner and helpers
 | MIT | MIT text, upstream copyright lines, then ours | nothing | `MIT` |
 | A choice including MIT | the same | the other license file (dual licensing) | unchanged |
 | 0BSD, Unlicense, CC0-1.0 | MIT, ours | nothing | `MIT` |
-| Apache-2.0, BSD, ISC | MIT for our changes | `LICENSE-<SPDX id>` and `NOTICE`, unchanged | both, `Apache-2.0 AND MIT` |
+| Apache-2.0, BSD, ISC, MIT-0 | MIT for our changes | `LICENSE-<SPDX id>` and `NOTICE`, unchanged | both, `Apache-2.0 AND MIT` |
 
 Our line is `Copyright (c) <year> Grammar Grove contributors`. Code or queries carried from another project keep
 that project's copyright line too. With more than one license, the README says what covers
