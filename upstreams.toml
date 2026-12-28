@@ -2070,3 +2070,17 @@ branch = "main"
 forked_at = "25bf80e9a719862bf020177525baee70e682749d"
 synced = "25bf80e9a719862bf020177525baee70e682749d"
 merged_prs = [1]
+
+[tree-sitter-tolk]
+upstream = "https://github.com/ton-blockchain/tree-sitter-tolk"
+branch = "main"
+fresh = true
+forked_at = "beba5629dc4c9f81ff2dbde107c7b177505399df"
+synced = "beba5629dc4c9f81ff2dbde107c7b177505399df"
+
+[tree-sitter-cobol]
+upstream = "https://github.com/nolanlwin/tree-sitter-cobol"
+branch = "main"
+fresh = true
+forked_at = "6f1a60ad52b52ccb5e794985454c6743531f17d7"
+synced = "6f1a60ad52b52ccb5e794985454c6743531f17d7"

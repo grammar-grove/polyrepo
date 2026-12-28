@@ -37,6 +37,7 @@ tree-sitter-cel git@github.com:grammar-grove/tree-sitter-cel.git
 tree-sitter-chatito git@github.com:grammar-grove/tree-sitter-chatito.git
 tree-sitter-chuck git@github.com:grammar-grove/tree-sitter-chuck.git
 tree-sitter-clojure git@github.com:grammar-grove/tree-sitter-clojure.git
+tree-sitter-cobol git@github.com:grammar-grove/tree-sitter-cobol.git
 tree-sitter-comment git@github.com:grammar-grove/tree-sitter-comment.git
 tree-sitter-commonlisp git@github.com:grammar-grove/tree-sitter-commonlisp.git
 tree-sitter-compact git@github.com:grammar-grove/tree-sitter-compact.git
@@ -273,6 +274,7 @@ tree-sitter-thrift git@github.com:grammar-grove/tree-sitter-thrift.git
 tree-sitter-tlaplus git@github.com:grammar-grove/tree-sitter-tlaplus.git
 tree-sitter-tmux git@github.com:grammar-grove/tree-sitter-tmux.git
 tree-sitter-todotxt git@github.com:grammar-grove/tree-sitter-todotxt.git
+tree-sitter-tolk git@github.com:grammar-grove/tree-sitter-tolk.git
 tree-sitter-toml git@github.com:grammar-grove/tree-sitter-toml.git
 tree-sitter-tsql git@github.com:grammar-grove/tree-sitter-tsql.git
 tree-sitter-turtle git@github.com:grammar-grove/tree-sitter-turtle.git
