@@ -469,7 +469,7 @@ def write_readme(repo: Path, upstream: dict, opts: dict, license_info: dict, man
     else:
         parent_text = ""
         if upstream["host"] == "github.com":
-            info = gh_json(["repos", f"{upstream['owner']}/{upstream['repo']}"])
+            info = gh_json([f"repos/{upstream['owner']}/{upstream['repo']}"])
             parent = (info or {}).get("parent") or {}
             if parent.get("full_name"):
                 parent_text = f", itself a fork of [{parent['full_name']}]({parent.get('html_url', '')})"
@@ -939,7 +939,7 @@ def format_table_row(cells: list[str], widths: list[int] | None = None) -> str:
 
 def insert_readme_row(path: Path, cells: list[str], repo: str) -> None:
     lines = path.read_text().splitlines()
-    header = next((i for i, line in enumerate(lines) if line.startswith("| Language |")), None)
+    header = next((i for i, line in enumerate(lines) if re.match(r"^\|\s*Language\s*\|", line)), None)
     if header is None:
         raise RuntimeError(f"{path}: no grammar table header")
     separator = header + 1
@@ -951,21 +951,20 @@ def insert_readme_row(path: Path, cells: list[str], repo: str) -> None:
     if any(f"/{repo})" in lines[i] for i, _ in rows):
         sys.exit(f"{repo} is already in {path}")
     padded = " --- " in lines[separator] or "--- " in lines[separator] or " ---" in lines[separator]
-    new_rows = list(rows)
     insert_at = next(
-        (i for i, (_, row_cells) in enumerate(new_rows) if row_cells[0].casefold() > cells[0].casefold()), len(new_rows)
+        (i for i, (_, row_cells) in enumerate(rows) if row_cells[0].casefold() > cells[0].casefold()), len(rows)
     )
-    new_rows.insert(insert_at, (None, cells))
+    insert_line = rows[insert_at][0] if insert_at < len(rows) else index
     if not padded:
-        new_lines = [format_table_row(row_cells) for _, row_cells in new_rows]
-        lines[header + 2 : index] = new_lines
+        new_line = format_table_row(cells)
     else:
-        header_cells = parse_table_row(lines[header])
-        width = max(len(header_cells), 4)
-        widths = [max(len(header_cells[c]), max(len(row_cells[c]) for _, row_cells in new_rows)) for c in range(width)]
-        lines[header] = format_table_row(header_cells, widths)
-        lines[separator] = "| " + " | ".join("-" * widths[c] for c in range(width)) + " |"
-        lines[header + 2 : index] = [format_table_row(row_cells, widths) for _, row_cells in new_rows]
+        widths = [len(part.strip()) for part in lines[separator].strip("|").split("|")]
+        new_line = (
+            "| "
+            + " | ".join(cell.ljust(widths[i]) if len(cell) < widths[i] else cell for i, cell in enumerate(cells))
+            + " |"
+        )
+    lines.insert(insert_line, new_line)
     path.write_text("\n".join(lines) + "\n")
 
 
@@ -1004,21 +1003,38 @@ def register(repo: str, upstream: dict, opts: dict, title: str, push: bool, base
 
 
 def publish(target: Path, repo: str, description: str) -> None:
-    if not run(["gh", "auth", "status"], check=False, capture=True).returncode == 0:
+    if run(["gh", "auth", "status"], check=False, capture=True).returncode != 0:
         raise RuntimeError("gh is not authenticated")
-    existing = gh_json(["repos", f"{ORG}/{repo}"])
-    if existing:
-        raise RuntimeError(f"{ORG}/{repo} already exists on GitHub")
-    run(["gh", "repo", "create", f"{ORG}/{repo}", "--public", "--description", description[:350]])
-    run(["git", "-C", str(target), "remote", "add", "origin", f"git@github.com:{ORG}/{repo}.git"])
-    run(["git", "-C", str(target), "push", "-u", "origin", "main"])
-    run(["git", "-C", str(target), "fetch", "--quiet", "origin", "main"])
-    remote_sha = git(target, "rev-parse", "origin/main")
+    existing = gh_json([f"repos/{ORG}/{repo}"])
+    if not existing:
+        run(["gh", "repo", "create", f"{ORG}/{repo}", "--public", "--description", description[:350]])
+    remotes = run(["git", "-C", str(target), "remote"], capture=True).stdout.splitlines()
+    if "origin" not in remotes:
+        run(["git", "-C", str(target), "remote", "add", "origin", f"git@github.com:{ORG}/{repo}.git"])
     local_sha = git(target, "rev-parse", "main")
-    if remote_sha != local_sha:
-        raise RuntimeError(f"push mismatch: local {local_sha}, remote {remote_sha}")
+    if not existing:
+        run(["git", "-C", str(target), "push", "-u", "origin", "main"])
+        run(["git", "-C", str(target), "fetch", "--quiet", "origin", "main"])
+        remote_sha = git(target, "rev-parse", "origin/main")
+        if remote_sha != local_sha:
+            raise RuntimeError(f"push mismatch: local {local_sha}, remote {remote_sha}")
+    else:
+        fetched = run(["git", "-C", str(target), "fetch", "--quiet", "origin", "main"], check=False, capture=True)
+        if fetched.returncode != 0:
+            run(["git", "-C", str(target), "push", "-u", "origin", "main"])
+        else:
+            remote_sha = git(target, "rev-parse", "origin/main")
+            if remote_sha != local_sha:
+                ancestor = run(
+                    ["git", "-C", str(target), "merge-base", "--is-ancestor", "origin/main", "main"],
+                    check=False,
+                    capture=True,
+                )
+                if ancestor.returncode != 0:
+                    raise RuntimeError(f"{ORG}/{repo} exists with unrelated history ({remote_sha} vs {local_sha})")
+                run(["git", "-C", str(target), "push", "origin", "main"])
     gh_api(
-        ["repos", f"{ORG}/{repo}"],
+        [f"repos/{ORG}/{repo}"],
         method="PATCH",
         fields=[
             ("f", f"description={description[:350]}"),
@@ -1030,14 +1046,14 @@ def publish(target: Path, repo: str, description: str) -> None:
     )
     labels = None
     for _ in range(10):
-        labels = gh_json(["repos", f"{ORG}/{repo}/labels", "--paginate"])
+        labels = gh_json([f"repos/{ORG}/{repo}/labels", "--paginate"])
         if labels:
             break
         time.sleep(2)
     if isinstance(labels, list):
         names = {label["name"] for label in labels}
         for name in names - set(LABELS):
-            gh_api(["repos", f"{ORG}/{repo}/labels/{urllib.parse.quote(name, safe='')}"], method="DELETE", check=False)
+            gh_api([f"repos/{ORG}/{repo}/labels/{urllib.parse.quote(name, safe='')}"], method="DELETE", check=False)
         for name, (color, desc) in LABELS.items():
             encoded = urllib.parse.quote(name, safe="")
             if name in names:
@@ -1115,10 +1131,8 @@ def main() -> int:
         if not opts["local_only"] and not opts["skip_register"] and not opts["defer_commit"]:
             ensure_clean_registration()
         if not opts["local_only"] and not meta.get("published"):
-            if not run(["gh", "auth", "status"], check=False, capture=True).returncode == 0:
+            if run(["gh", "auth", "status"], check=False, capture=True).returncode != 0:
                 sys.exit("gh is not authenticated")
-            if gh_json(["repos", f"{ORG}/{repo}"]):
-                sys.exit(f"{ORG}/{repo} already exists on GitHub")
     else:
         upstream = parsed_upstream
         if not opts["apply"]:
@@ -1128,9 +1142,9 @@ def main() -> int:
         if opts["apply"] and not opts["local_only"] and not opts["skip_register"] and not opts["defer_commit"]:
             ensure_clean_registration()
         if opts["apply"] and not opts["local_only"]:
-            if not run(["gh", "auth", "status"], check=False, capture=True).returncode == 0:
+            if run(["gh", "auth", "status"], check=False, capture=True).returncode != 0:
                 sys.exit("gh is not authenticated")
-            if gh_json(["repos", f"{ORG}/{repo}"]):
+            if gh_json([f"repos/{ORG}/{repo}"]):
                 sys.exit(f"{ORG}/{repo} already exists on GitHub")
         if opts["apply"]:
             target.parent.mkdir(parents=True, exist_ok=True)
