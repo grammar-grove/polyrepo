@@ -218,3 +218,10 @@ source = "tree-sitter-embedded-template"
 rev = "ef4c1e6076e2c163702f39d275f72a5068874425"
 path = "grammar.js"
 into = "grammar/embedded_template.js"
+
+[[base]]
+repo = "tree-sitter-wast"
+source = "tree-sitter-wat"
+rev = "72df01726878240ac090d6df1e7a12fc5527425e"
+path = "grammar.js"
+into = "grammar/wat.js"
