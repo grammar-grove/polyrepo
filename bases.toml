@@ -253,3 +253,66 @@ source = "https://github.com/tree-sitter/tree-sitter-css"
 rev = "6e327db434fec0ee90f006697782e43ec855adf5"
 path = "grammar.js"
 into = "grammar/css.js"
+
+[[base]]
+repo = "tree-sitter-glimmer-javascript"
+source = "tree-sitter-javascript"
+rev = "3a837b6f3658ca3618f2022f8707e29739c91364"
+path = "grammar.js"
+into = "grammar/javascript.js"
+
+[[base]]
+repo = "tree-sitter-maud"
+source = "tree-sitter-rust"
+rev = "77a3747266f4d621d0757825e6b11edcbf991ca5"
+path = "grammar.js"
+into = "grammar/rust.js"
+
+[[base]]
+repo = "tree-sitter-objcpp"
+source = "tree-sitter-c"
+rev = "7fa1be1b694b6e763686793d97da01f36a0e5c12"
+path = "grammar.js"
+into = "grammar/c.js"
+
+[[base]]
+repo = "tree-sitter-objcpp"
+source = "https://github.com/tree-sitter/tree-sitter-cpp"
+rev = "f41e1a044c8a84ea9fa8577fdd2eab92ec96de02"
+path = "grammar.js"
+into = "grammar/cpp.js"
+
+[[base]]
+repo = "tree-sitter-pandoc-markdown"
+source = "https://github.com/tree-sitter-grammars/tree-sitter-markdown"
+rev = "b7eba93e6a3e588e259e831416ac11abdaa8616a"
+path = "tree-sitter-markdown/grammar.js"
+into = "grammar/markdown.js"
+
+[[base]]
+repo = "tree-sitter-pandoc-markdown"
+source = "https://github.com/tree-sitter-grammars/tree-sitter-markdown"
+rev = "b7eba93e6a3e588e259e831416ac11abdaa8616a"
+path = "tree-sitter-markdown-inline/grammar.js"
+into = "grammar/markdown-inline.js"
+
+[[base]]
+repo = "tree-sitter-pandoc-markdown"
+source = "https://github.com/tree-sitter-grammars/tree-sitter-markdown"
+rev = "b7eba93e6a3e588e259e831416ac11abdaa8616a"
+path = "common/common.js"
+into = "common/common.js"
+
+[[base]]
+repo = "tree-sitter-pandoc-markdown"
+source = "https://github.com/tree-sitter-grammars/tree-sitter-markdown"
+rev = "b7eba93e6a3e588e259e831416ac11abdaa8616a"
+path = "tree-sitter-markdown/src/scanner.c"
+into = "src/markdown/scanner.c"
+
+[[base]]
+repo = "tree-sitter-pandoc-markdown"
+source = "https://github.com/tree-sitter-grammars/tree-sitter-markdown"
+rev = "b7eba93e6a3e588e259e831416ac11abdaa8616a"
+path = "tree-sitter-markdown-inline/src/scanner.c"
+into = "src/markdown-inline/scanner.c"
