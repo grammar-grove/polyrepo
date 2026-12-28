@@ -3,12 +3,16 @@
 dot-github git@github.com:grammar-grove/.github.git
 tree-sitter-abl git@github.com:grammar-grove/tree-sitter-abl.git
 tree-sitter-abnf git@github.com:grammar-grove/tree-sitter-abnf.git
+tree-sitter-acadia git@github.com:grammar-grove/tree-sitter-acadia.git
 tree-sitter-actionscript git@github.com:grammar-grove/tree-sitter-actionscript.git
 tree-sitter-agda git@github.com:grammar-grove/tree-sitter-agda.git
 tree-sitter-aiken git@github.com:grammar-grove/tree-sitter-aiken.git
+tree-sitter-allium git@github.com:grammar-grove/tree-sitter-allium.git
 tree-sitter-alloy git@github.com:grammar-grove/tree-sitter-alloy.git
+tree-sitter-amdgpu-asm git@github.com:grammar-grove/tree-sitter-amdgpu-asm.git
 tree-sitter-angular git@github.com:grammar-grove/tree-sitter-angular.git
 tree-sitter-asciidoc git@github.com:grammar-grove/tree-sitter-asciidoc.git
+tree-sitter-askama git@github.com:grammar-grove/tree-sitter-askama.git
 tree-sitter-asm git@github.com:grammar-grove/tree-sitter-asm.git
 tree-sitter-astro git@github.com:grammar-grove/tree-sitter-astro.git
 tree-sitter-autoit git@github.com:grammar-grove/tree-sitter-autoit.git
@@ -262,6 +266,7 @@ tree-sitter-systemtap git@github.com:grammar-grove/tree-sitter-systemtap.git
 tree-sitter-syzlang git@github.com:grammar-grove/tree-sitter-syzlang.git
 tree-sitter-tablegen git@github.com:grammar-grove/tree-sitter-tablegen.git
 tree-sitter-task git@github.com:grammar-grove/tree-sitter-task.git
+tree-sitter-terra git@github.com:grammar-grove/tree-sitter-terra.git
 tree-sitter-test git@github.com:grammar-grove/tree-sitter-test.git
 tree-sitter-textproto git@github.com:grammar-grove/tree-sitter-textproto.git
 tree-sitter-thrift git@github.com:grammar-grove/tree-sitter-thrift.git

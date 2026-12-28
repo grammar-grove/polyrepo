@@ -2039,3 +2039,34 @@ branch = "main"
 fresh = true
 forked_at = "3af19dadd74477952126e8cf5da4149108a632ac"
 synced = "3af19dadd74477952126e8cf5da4149108a632ac"
+
+[tree-sitter-terra]
+upstream = "https://github.com/tpkessler/tree-sitter-terra"
+branch = "main"
+forked_at = "f516d097f03ed337290de913c8ea855cecfb596b"
+synced = "f516d097f03ed337290de913c8ea855cecfb596b"
+
+[tree-sitter-acadia]
+upstream = "https://github.com/Mehgugs/tree-sitter-acadia"
+branch = "main"
+forked_at = "2c878bffbf5ec9a95ea40255347d78ff8434b438"
+synced = "2c878bffbf5ec9a95ea40255347d78ff8434b438"
+
+[tree-sitter-allium]
+upstream = "https://github.com/juxt/tree-sitter-allium"
+branch = "main"
+forked_at = "1ff997766e298071620634bb447dbce882a673a4"
+synced = "1ff997766e298071620634bb447dbce882a673a4"
+
+[tree-sitter-amdgpu-asm]
+upstream = "https://github.com/Flakebi/tree-sitter-amdgpu-asm"
+branch = "main"
+forked_at = "533f4c8da31eb9d3a58f99e48e01188221badbb2"
+synced = "533f4c8da31eb9d3a58f99e48e01188221badbb2"
+
+[tree-sitter-askama]
+upstream = "https://github.com/lpnh/tree-sitter-askama"
+branch = "main"
+forked_at = "25bf80e9a719862bf020177525baee70e682749d"
+synced = "25bf80e9a719862bf020177525baee70e682749d"
+merged_prs = [1]
