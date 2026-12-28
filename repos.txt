@@ -283,6 +283,7 @@ tree-sitter-styled git@github.com:grammar-grove/tree-sitter-styled.git
 tree-sitter-svelte git@github.com:grammar-grove/tree-sitter-svelte.git
 tree-sitter-sway git@github.com:grammar-grove/tree-sitter-sway.git
 tree-sitter-sxhkdrc git@github.com:grammar-grove/tree-sitter-sxhkdrc.git
+tree-sitter-sysml git@github.com:grammar-grove/tree-sitter-sysml.git
 tree-sitter-systemrdl git@github.com:grammar-grove/tree-sitter-systemrdl.git
 tree-sitter-systemtap git@github.com:grammar-grove/tree-sitter-systemtap.git
 tree-sitter-syzlang git@github.com:grammar-grove/tree-sitter-syzlang.git

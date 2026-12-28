@@ -2222,3 +2222,10 @@ upstream = "https://gitlab.com/WhyNotHugo/tree-sitter-jsonc"
 branch = "main"
 forked_at = "f7890ba894d885d1b2b721cfae759b07d53c8886"
 synced = "f7890ba894d885d1b2b721cfae759b07d53c8886"
+
+[tree-sitter-sysml]
+upstream = "https://github.com/jackhale98/tree-sitter-sysml"
+branch = "main"
+fresh = true
+forked_at = "b709531a91af0b8459b0efbf38418c5cdd641a9f"
+synced = "b709531a91af0b8459b0efbf38418c5cdd641a9f"
