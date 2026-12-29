@@ -306,7 +306,7 @@ into = "common/common.js"
 [[base]]
 repo = "tree-sitter-pandoc-markdown"
 source = "https://github.com/tree-sitter-grammars/tree-sitter-markdown"
-rev = "b7eba93e6a3e588e259e831416ac11abdaa8616a"
+rev = "38dc6f5297551f070d15a33fda3da89f01863a04"
 path = "tree-sitter-markdown/src/scanner.c"
 into = "src/markdown/scanner.c"
 
